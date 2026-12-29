@@ -335,13 +335,13 @@
             </div>
             <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-2">
               <div class="text-xs font-bold text-emerald-600 uppercase">02 · Lo que elegimos</div>
-              <h3 class="font-bold text-slate-900">Variables de decisión</h3>
+              <h3 class="font-bold text-slate-900">Decisiones</h3>
               <p class="text-xs text-slate-600 leading-relaxed">Incógnitas que el optimizador determina: qué vehículo atiende cada parada, en qué orden, qué patrón de corte usar o qué turno asignar.</p>
               <div class="math-chip text-[11px] bg-emerald-50 border border-emerald-200 rounded-lg p-2 text-emerald-900">xᵢⱼₖ ∈ {0, 1}, tᵢ ≥ 0</div>
             </div>
             <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-2">
               <div class="text-xs font-bold text-sky-600 uppercase">03 · Lo que importa</div>
-              <h3 class="font-bold text-slate-900">Función objetivo</h3>
+              <h3 class="font-bold text-slate-900">Objetivo</h3>
               <p class="text-xs text-slate-600 leading-relaxed">El criterio medible a optimizar: minimizar costo total, kilómetros, merma, CO₂ o tardanzas; o maximizar cumplimiento y nivel de servicio.</p>
               <div class="math-chip text-[11px] bg-sky-50 border border-sky-200 rounded-lg p-2 text-sky-900">min Σ cᵢⱼ · xᵢⱼₖ + λ · penalidades</div>
             </div>
@@ -1146,7 +1146,7 @@
       vrp: {
         user: 'Tenemos 2 furgones en San Isidro (100 kg c/u) y 8 entregas en Miraflores, Surco, San Borja, Lince y Callao con horarios estrictos. ¿Cómo organizamos las rutas?',
         bot: 'Preparamos <strong>2 rutas balanceadas</strong> cumpliendo todas las ventanas horarias y la capacidad de cada unidad. Evitas cruces innecesarios por Lima.',
-        mathNote: 'Modelo: CVRPTW · Función objetivo: min distancia total · Reglas duras: capacidad ≤ 100 kg y ventanas horarias estrictas.',
+        mathNote: 'Modelo: CVRPTW · Objetivo: min distancia total · Reglas duras: capacidad ≤ 100 kg y ventanas horarias estrictas.',
         verifier: '✓ 0 sobrecargas · 0 horarios incumplidos',
         kpis: [
           { label: 'Plan manual', value: '54.6 km' },
@@ -1318,11 +1318,11 @@
 
         <div class="grid sm:grid-cols-2 gap-4">
           <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1">
-            <div class="text-[11px] font-bold uppercase text-emerald-700">Variables de decisión</div>
+            <div class="text-[11px] font-bold uppercase text-emerald-700">Decisiones</div>
             <p class="text-xs text-slate-700 leading-relaxed">${current.variables}</p>
           </div>
           <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1">
-            <div class="text-[11px] font-bold uppercase text-sky-700">Función objetivo</div>
+            <div class="text-[11px] font-bold uppercase text-sky-700">Objetivo</div>
             <p class="text-xs text-slate-700 leading-relaxed">${current.objective}</p>
           </div>
         </div>
