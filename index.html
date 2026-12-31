@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>chat2opt — Optimización Operativa y Ciencia de las Decisiones</title>
+  <title>chat2opt — Optimización operativa y ciencia de las decisiones</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -55,8 +55,7 @@
         <button type="button" data-nav="casos" class="nav-tab px-3 py-1.5 rounded-lg border border-transparent hover:text-slate-900 transition">Casos de estudio</button>
         <button type="button" data-nav="fundamentos" class="nav-tab px-3 py-1.5 rounded-lg border border-transparent hover:text-slate-900 transition">Fundamentos</button>
         <button type="button" data-nav="demo" class="nav-tab px-3 py-1.5 rounded-lg border border-transparent hover:text-slate-900 transition">Demo en vivo</button>
-        <button type="button" data-nav="calculadora" class="nav-tab px-3 py-1.5 rounded-lg border border-transparent hover:text-slate-900 transition">Calculadora</button>
-        <button type="button" data-nav="equipo" class="nav-tab px-3 py-1.5 rounded-lg border border-transparent hover:text-slate-900 transition">Equipo y planes</button>
+        <button type="button" data-nav="calculadora" class="nav-tab px-3 py-1.5 rounded-lg border border-transparent hover:text-slate-900 transition">Planes y calculadora</button>
       </nav>
 
       <div class="flex items-center gap-2 shrink-0">
@@ -75,8 +74,7 @@
       <button type="button" data-nav="casos" class="nav-tab px-3 py-2 rounded-lg border border-slate-200 text-left">Casos de estudio</button>
       <button type="button" data-nav="fundamentos" class="nav-tab px-3 py-2 rounded-lg border border-slate-200 text-left">Fundamentos</button>
       <button type="button" data-nav="demo" class="nav-tab px-3 py-2 rounded-lg border border-slate-200 text-left">Demo en vivo</button>
-      <button type="button" data-nav="calculadora" class="nav-tab px-3 py-2 rounded-lg border border-slate-200 text-left">Calculadora</button>
-      <button type="button" data-nav="equipo" class="nav-tab px-3 py-2 rounded-lg border border-slate-200 text-left">Equipo y planes</button>
+      <button type="button" data-nav="calculadora" class="nav-tab col-span-2 px-3 py-2 rounded-lg border border-slate-200 text-left">Planes y calculadora</button>
     </div>
   </header>
 
@@ -97,11 +95,11 @@
               Especialistas con +6 años optimizando operaciones internacionales
             </div>
             <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
-              Decisiones operativas óptimas,<br />
-              <span class="text-emerald-400">explicadas y auditadas en segundos.</span>
+              Decisiones óptimas,<br />
+              <span class="text-emerald-400">a un mensaje de distancia.</span>
             </h1>
             <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
-              Transformamos problemas complejos de rutas, flotas, corte de materiales, programación de planta y turnos en un <strong class="text-white">plan matemáticamente verificado</strong>. Solo envíanos tus restricciones como en un chat — sin licencias anuales costosas ni proyectos de meses.
+              Transformamos problemas complejos de rutas, corte de materiales, programación de planta y de turnos en <strong class="text-white">planes matemáticamente verificados</strong>. Cuéntanos tus reglas por chat, completa una plantilla Excel y recibe soluciones listas para ejecutar — sin licencias anuales costosas ni proyectos de meses.
             </p>
             <div class="flex flex-wrap gap-3 pt-2">
               <button type="button" data-nav="demo" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm sm:text-base shadow-lg shadow-emerald-500/25 flex items-center gap-2 transition">
@@ -172,19 +170,82 @@
       </section>
 
       <!-- EXPLORE SECTIONS GRID -->
-      <section id="sectores" class="max-w-7xl mx-auto px-4 sm:px-6 py-14 space-y-10">
+      
+      <!-- HOW IT WORKS: CONVERSATION + EXCEL TEMPLATE -->
+      <section class="max-w-7xl mx-auto px-5 sm:px-8 py-10">
+        <div class="bg-slate-900 text-white rounded-3xl p-6 sm:p-10 border border-slate-800 shadow-lg">
+          <div class="max-w-2xl mb-7">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Cómo funciona en la práctica</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">De una conversación a un plan verificado</h2>
+            <p class="text-sm text-slate-300 mt-2">No necesitas cambiar de software ni saber programación. Nosotros guiamos el levantamiento y tú llenas una plantilla simple con tus datos.</p>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5 space-y-2">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500 text-slate-950 font-extrabold text-sm flex items-center justify-center">1</div>
+              <h3 class="font-bold text-sm text-white">Fase exploratoria</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">En el chat te hacemos preguntas concretas sobre tus reglas, capacidades, horarios y qué quieres priorizar.</p>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5 space-y-2">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500 text-slate-950 font-extrabold text-sm flex items-center justify-center">2</div>
+              <h3 class="font-bold text-sm text-white">Plantilla en Excel</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">Acordamos una estructura clara en Excel. Tú solo completas tus datos reales (pedidos, flota, turnos u órdenes) y la envías.</p>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5 space-y-2">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500 text-slate-950 font-extrabold text-sm flex items-center justify-center">3</div>
+              <h3 class="font-bold text-sm text-white">Plan visual y verificado</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">Te devolvemos mapas, cronogramas o mallas listas para ejecutar, explicando cada ahorro y comprobando cero incumplimientos.</p>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-5 space-y-2">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500 text-slate-950 font-extrabold text-sm flex items-center justify-center">4</div>
+              <h3 class="font-bold text-sm text-white">Preguntas y ajustes</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">Puedes consultar por qué se tomó una decisión o pedir cambios en texto (ej. un horario nuevo o una baja) y recalculamos.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CORE CAPABILITIES: STATIC, DYNAMIC & UNCERTAINTY -->
+      <section class="max-w-7xl mx-auto px-5 sm:px-8 pb-12">
+        <div class="text-center max-w-2xl mx-auto mb-7">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Funcionalidades según tu operación</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Estática, dinámica y bajo incertidumbre</h2>
+          <p class="text-sm text-slate-600 mt-2">Modelamos tanto tu operación del día como escenarios que cambian hora a hora o con demanda incierta.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-5">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-3 card-hover">
+            <span class="inline-block px-2.5 py-1 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">Foto del momento</span>
+            <h3 class="text-lg font-extrabold text-slate-900">Optimización estática</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Resuelve el plan completo con todos los datos conocidos al inicio del día o de la semana: reparto diario, corte de material o asignación de turnos.</p>
+            <div class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-3 py-2">Ideal para: planificación diaria o semanal estable.</div>
+          </div>
+          <div class="bg-white rounded-2xl border-2 border-emerald-500 p-6 space-y-3 shadow-sm card-hover">
+            <span class="inline-block px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">Evolución en el tiempo</span>
+            <h3 class="text-lg font-extrabold text-slate-900">Optimización dinámica</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Actualiza decisiones a medida que cambian las condiciones: pedidos urgentes, averías de flota, tráfico o reprogramación de planta en distintos periodos.</p>
+            <div class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-3 py-2">Ideal para: operaciones en vivo y varios periodos.</div>
+          </div>
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-3 card-hover">
+            <span class="inline-block px-2.5 py-1 rounded-full text-[11px] font-bold bg-sky-100 text-sky-800">Riesgo controlado</span>
+            <h3 class="text-lg font-extrabold text-slate-900">Optimización con incertidumbre</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Protege tu plan cuando no todo es seguro: demanda variable, tiempos de viaje impredecibles o ausencias, equilibrando costo y nivel de servicio.</p>
+            <div class="text-[11px] font-semibold text-sky-800 bg-sky-50 border border-sky-200 rounded-xl px-3 py-2">Ideal para: inventarios críticos, minería y salud.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sectores" class="max-w-7xl mx-auto px-5 sm:px-8 py-14 space-y-10">
         <div class="text-center max-w-2xl mx-auto">
           <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Dossier comercial y técnico</span>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Todo lo que necesitas para evaluar el impacto real</h2>
           <p class="text-sm text-slate-600 mt-2">Combinamos claridad ejecutiva con rigor de Investigación de Operaciones para que tu equipo entienda exactamente qué optimizamos y por qué funciona.</p>
         </div>
 
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid md:grid-cols-2 gap-6">
           <button type="button" data-nav="casos" class="text-left bg-white rounded-2xl border border-slate-200 p-6 card-hover flex flex-col justify-between gap-4">
             <div class="space-y-2.5">
               <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center"><i data-lucide="layers" class="w-5 h-5"></i></div>
-              <h3 class="font-bold text-slate-900 text-base">11 Casos de Estudio Detallados</h3>
-              <p class="text-xs sm:text-sm text-slate-600">Courier, farmacia, minería, gas/GNL, corte 1D, scheduling, balanceo de líneas, lot sizing, diseño de fábrica, picking de almacén y turnos 48h.</p>
+              <h3 id="homeCaseCountTitle" class="font-bold text-slate-900 text-base">Casos de estudio</h3>
+              <p class="text-xs sm:text-sm text-slate-600">Courier, farmacia, minería, gas/GNL, corte de material, programación de planta, balanceo de líneas, tamaño de lote, distribución de planta, preparación de pedidos y turnos 48h.</p>
             </div>
             <span class="text-xs font-bold text-emerald-600 flex items-center gap-1">Ver modelos y resultados <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </button>
@@ -192,8 +253,8 @@
           <button type="button" data-nav="fundamentos" class="text-left bg-white rounded-2xl border border-slate-200 p-6 card-hover flex flex-col justify-between gap-4">
             <div class="space-y-2.5">
               <div class="w-10 h-10 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center"><i data-lucide="sigma" class="w-5 h-5"></i></div>
-              <h3 class="font-bold text-slate-900 text-base">Fundamentos Matemáticos</h3>
-              <p class="text-xs sm:text-sm text-slate-600">Optimización estática, dinámica y bajo incertidumbre, explosión combinatoria (NP-hard) y evidencia científica de por qué no confiar en chats de IA (Claude, ChatGPT, Gemini).</p>
+              <h3 class="font-bold text-slate-900 text-base">Fundamentos matemáticos</h3>
+              <p class="text-xs sm:text-sm text-slate-600">Optimización estática, dinámica y bajo incertidumbre, explosión combinatoria y evidencia científica de por qué no confiar en chats de IA (Claude, ChatGPT, Gemini).</p>
             </div>
             <span class="text-xs font-bold text-emerald-600 flex items-center gap-1">Entender la ciencia <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </button>
@@ -201,8 +262,8 @@
           <button type="button" data-nav="demo" class="text-left bg-white rounded-2xl border border-slate-200 p-6 card-hover flex flex-col justify-between gap-4">
             <div class="space-y-2.5">
               <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center"><i data-lucide="message-square" class="w-5 h-5"></i></div>
-              <h3 class="font-bold text-slate-900 text-base">Demo Interactiva</h3>
-              <p class="text-xs sm:text-sm text-slate-600">Simula una solicitud en 5 escenarios distintos y observa el antes vs. después, las asignaciones exactas y el chequeo de auditoría.</p>
+              <h3 class="font-bold text-slate-900 text-base">Demo interactiva</h3>
+              <p class="text-xs sm:text-sm text-slate-600">Simula una solicitud en 6 escenarios distintos y observa el antes vs. después, las asignaciones exactas y el chequeo de auditoría.</p>
             </div>
             <span class="text-xs font-bold text-emerald-600 flex items-center gap-1">Probar ejemplos <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </button>
@@ -210,21 +271,10 @@
           <button type="button" data-nav="calculadora" class="text-left bg-white rounded-2xl border border-slate-200 p-6 card-hover flex flex-col justify-between gap-4">
             <div class="space-y-2.5">
               <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center"><i data-lucide="calculator" class="w-5 h-5"></i></div>
-              <h3 class="font-bold text-slate-900 text-base">Calculadora de Ahorro y Margen</h3>
-              <p class="text-xs sm:text-sm text-slate-600">Estima tus kilómetros y soles ahorrados al mes, y calcula cuánto se amplifica tu utilidad neta al reducir costos operativos.</p>
+              <h3 class="font-bold text-slate-900 text-base">Planes y calculadora de ahorro</h3>
+              <p class="text-xs sm:text-sm text-slate-600">Estima tus kilómetros y soles ahorrados al mes, calcula el impacto en tu utilidad neta y revisa nuestros paquetes en soles desde S/ 0.</p>
             </div>
-            <span class="text-xs font-bold text-emerald-600 flex items-center gap-1">Simular mi empresa <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
-          </button>
-
-          <button type="button" data-nav="equipo" class="text-left bg-white rounded-2xl border border-slate-200 p-6 card-hover flex flex-col justify-between gap-4 md:col-span-2 lg:col-span-2">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div class="space-y-2 max-w-2xl">
-                <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center"><i data-lucide="users" class="w-5 h-5"></i></div>
-                <h3 class="font-bold text-slate-900 text-base">Equipo con Experiencia Internacional y Planes en Soles</h3>
-                <p class="text-xs sm:text-sm text-slate-600">Profesionales calificados con más de 6 años optimizando problemas reales en empresas grandes de operación internacional (courier, farmacia, industria, minería y energía). Empieza con un diagnóstico gratis (S/ 0).</p>
-              </div>
-              <span class="shrink-0 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold">Conocer equipo y planes</span>
-            </div>
+            <span class="text-xs font-bold text-emerald-600 flex items-center gap-1">Ver ahorro y planes <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </button>
         </div>
 
@@ -274,6 +324,40 @@
           </div>
         </div>
       </section>
+    
+      <!-- TEAM CREDIBILITY AT END OF LANDING -->
+      <section class="bg-slate-50 border-t border-slate-200 py-14">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <!-- TEAM SECTION (moved to Fundamentos, no conferences/publications) -->
+        <div class="space-y-8">
+          <div class="max-w-3xl space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Quiénes respaldan cada modelo</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Equipo con formación y experiencia internacional</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Contamos con un equipo capacitado con <strong>doctorados, maestrías y títulos en Francia y Perú</strong>, y con más de <strong>6 años de experiencia</strong> optimizando operaciones complejas en empresas internacionales de logística, farmacia, consultoría, minería y energía.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center"><i data-lucide="globe" class="w-5 h-5"></i></div>
+              <h3 class="font-bold text-slate-900">Experiencia comprobada</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Más de 6 años diseñando y operando soluciones de optimización en empresas de alto volumen, priorizando resultados medibles y adopción sencilla.</p>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center"><i data-lucide="graduation-cap" class="w-5 h-5"></i></div>
+              <h3 class="font-bold text-slate-900">Formación en Francia y Perú</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Especialistas con doctorado, maestría y títulos en Investigación de Operaciones, matemáticas aplicadas e ingeniería industrial.</p>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center"><i data-lucide="lock" class="w-5 h-5"></i></div>
+              <h3 class="font-bold text-slate-900">Confidencialidad y trato directo</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Tus datos operativos nunca se exponen ni se comparten con terceros. Trabajamos con acuerdos de confidencialidad (NDA) y acompañamiento directo en Lima.</p>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+
     </div>
 
     <!-- ========================================================= -->
@@ -288,13 +372,13 @@
             Cada caso explica de forma intuitiva el impacto de negocio y la estructura exacta del problema: qué decidimos, qué maximizamos o minimizamos, y qué restricciones reales impiden resolverlo al ojo.
           </p>
           <div class="flex flex-wrap gap-2 pt-3" id="caseFilterBar">
-            <button type="button" data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500 text-slate-950">Todos (11)</button>
-            <button type="button" data-filter="logistica" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Logística &amp; Almacén</button>
-            <button type="button" data-filter="industria" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Producción &amp; Scheduling</button>
+            <button type="button" data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500 text-slate-950">Todos (12)</button>
+            <button type="button" data-filter="logistica" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Logística y Almacén</button>
+            <button type="button" data-filter="industria" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Producción y Planta</button>
             <button type="button" data-filter="fabrica" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Diseño de Fábrica</button>
-            <button type="button" data-filter="salud" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Farmacia &amp; Salud</button>
-            <button type="button" data-filter="energia" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Minería &amp; Gas</button>
-            <button type="button" data-filter="personas" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Fuerza Laboral</button>
+            <button type="button" data-filter="salud" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Farmacia y Salud</button>
+            <button type="button" data-filter="energia" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Minería y Gas</button>
+            <button type="button" data-filter="personas" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-white hover:bg-white/20">Personal y Turnos</button>
           </div>
         </div>
       </section>
@@ -358,9 +442,9 @@
         <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-5 space-y-4">
             <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Por qué Excel no escala</span>
-            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Explosión combinatoria (problemas NP-hard)</h2>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Explosión combinatoria en operaciones reales</h2>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Si tienes <strong>n</strong> paradas que ordenar en una sola ruta, el número de secuencias posibles crece como <strong>n!</strong> (factorial). No se pueden "probar todas" ni con la computadora más rápida del planeta.
+              Cada vez que agregas unas pocas paradas, órdenes o turnos, las combinaciones posibles no solo suman: se <strong>multiplican de golpe</strong>. Con apenas una docena de puntos ya existen cientos de millones de formas de ordenar una ruta; probarlas a mano en Excel es inviable y cualquier atajo manual suele dejar ahorros importantes sin aprovechar.
             </p>
             <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
               <div class="flex justify-between items-center text-xs font-semibold">
@@ -370,7 +454,7 @@
               <input id="combSlider" type="range" min="4" max="20" value="12" class="w-full accent-emerald-500" />
               <div class="grid grid-cols-2 gap-3 pt-1">
                 <div>
-                  <div class="text-[11px] text-slate-500">Permutaciones posibles (n!)</div>
+                  <div class="text-[11px] text-slate-500">Formas distintas de ordenar la ruta</div>
                   <div id="combFactVal" class="text-base font-extrabold text-slate-900 tabular-nums">479,001,600</div>
                 </div>
                 <div>
@@ -413,7 +497,7 @@
             </p>
             <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
               <li class="flex gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-amber-500 shrink-0 mt-0.5"></i><span>En ruteo de vehículos (<strong>VRP</strong>), la resolución directa en texto logró solo <strong>41.7% de factibilidad</strong> y <strong>0.0% de optimalidad</strong>.</span></li>
-              <li class="flex gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-amber-500 shrink-0 mt-0.5"></i><span>En asignación de personal (<strong>Crew Assignment</strong>), bajó a <strong>0.8% factible</strong> y <strong>0.0% óptimo</strong>.</span></li>
+              <li class="flex gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-amber-500 shrink-0 mt-0.5"></i><span>En asignación de personal a turnos, bajó a <strong>0.8% factible</strong> y <strong>0.0% óptimo</strong>.</span></li>
               <li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i><span>Incluso acoplando un asistente de IA a un optimizador externo, estudios independientes (<strong>OPT-Engine, may 2026</strong>) muestran fallos del <strong>35%</strong> al <strong>64.5%</strong> sin validación experta.</span></li>
             </ul>
             <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 font-medium">
@@ -426,7 +510,7 @@
         <div class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 grid md:grid-cols-3 gap-6">
           <div class="space-y-2">
             <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider">Concepto clave 01</div>
-            <h3 class="text-lg font-extrabold">Factibilidad vs. Optimalidad</h3>
+            <h3 class="text-lg font-extrabold">Factibilidad vs. optimalidad</h3>
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Una solución es <strong>factible</strong> si respeta todas las reglas duras (capacidad, horarios, ley laboral). Es <strong>óptima</strong> si además es la que logra el mejor costo o servicio posible entre todas las factibles.</p>
           </div>
           <div class="space-y-2">
@@ -454,7 +538,7 @@
                 <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center"><i data-lucide="target" class="w-5 h-5"></i></div>
                 <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Foto fija</span>
               </div>
-              <h3 class="font-bold text-slate-900 text-base">Optimización Estática</h3>
+              <h3 class="font-bold text-slate-900 text-base">Optimización estática</h3>
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Resuelve el plan óptimo para un corte o periodo definido cuando los datos ya son conocidos (pedidos cerrados del día, lista de cortes o turnos de la semana).</p>
               <div class="text-[11px] font-semibold text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-2.5">Ej.: Rutas diarias de reparto, corte 1D, diseño de planta inicial.</div>
             </div>
@@ -463,16 +547,16 @@
                 <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center"><i data-lucide="activity" class="w-5 h-5"></i></div>
                 <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-50 text-sky-700">Evolución en el tiempo</span>
               </div>
-              <h3 class="font-bold text-slate-900 text-base">Optimización Dinámica</h3>
+              <h3 class="font-bold text-slate-900 text-base">Optimización dinámica</h3>
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Coordina decisiones encadenadas horizonte tras horizonte y re-optimiza en vivo cuando aparecen pedidos urgentes, fallas de equipo, tráfico o cambios de inventario.</p>
-              <div class="text-[11px] font-semibold text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-2.5">Ej.: Re-despacho de flota, scheduling multi-periodo, inventarios IRP.</div>
+              <div class="text-[11px] font-semibold text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-2.5">Ej.: Re-despacho de flota, programación de varios periodos, reposición de inventarios.</div>
             </div>
             <div class="bg-white rounded-2xl border border-slate-200 p-6 card-hover space-y-3">
               <div class="flex items-center justify-between">
                 <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center"><i data-lucide="shield" class="w-5 h-5"></i></div>
                 <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-50 text-amber-700">Estocástica / Robusta</span>
               </div>
-              <h3 class="font-bold text-slate-900 text-base">Optimización con Incertidumbre</h3>
+              <h3 class="font-bold text-slate-900 text-base">Optimización con incertidumbre</h3>
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Protege tu margen y nivel de servicio cuando la demanda, los tiempos de viaje o los costos no son exactos. Evalúa escenarios para minimizar riesgo sin sobredimensionar recursos.</p>
               <div class="text-[11px] font-semibold text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-2.5">Ej.: Stock de seguridad en GNL, picos de demanda en farmacia, compras.</div>
             </div>
@@ -547,54 +631,98 @@
             <a href="https://claude.com/pricing" target="_blank" rel="noopener" class="shrink-0 text-slate-500 underline hover:text-slate-800">Ref. plan USD 200 ↗</a>
           </div>
         </div>
+      
+        <!-- TEAM SECTION (moved to Fundamentos, no conferences/publications) -->
+        <div class="pt-4 space-y-6">
+          <div class="max-w-3xl space-y-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Quiénes respaldan cada modelo</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Equipo con formación internacional y experiencia real</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Contamos con un equipo capacitado con <strong>doctorados, maestrías y títulos en Francia y Perú</strong>, y más de <strong>6 años de experiencia</strong> optimizando operaciones complejas en empresas grandes internacionales de logística, farmacia, industria, minería y energía.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center"><i data-lucide="globe" class="w-5 h-5"></i></div>
+              <h3 class="font-bold text-slate-900">Experiencia comprobada</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Más de 6 años diseñando y operando soluciones de optimización en empresas de alto volumen, priorizando resultados medibles y adopción sencilla.</p>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center"><i data-lucide="graduation-cap" class="w-5 h-5"></i></div>
+              <h3 class="font-bold text-slate-900">Formación en Francia y Perú</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Especialistas con doctorado, maestría e ingeniería en Investigación de Operaciones, matemáticas aplicadas e ingeniería industrial.</p>
+            </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center"><i data-lucide="lock" class="w-5 h-5"></i></div>
+              <h3 class="font-bold text-slate-900">Confidencialidad y trato directo</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Tus datos operativos nunca se exponen ni se comparten con terceros. Trabajamos con acuerdos de confidencialidad (NDA) y acompañamiento directo en Lima.</p>
+            </div>
+          </div>
+        </div>
+
       </section>
     </div>
 
     <!-- ========================================================= -->
     <!-- VIEW 4: DEMO INTERACTIVA (PRESERVED + ENHANCED)           -->
     <!-- ========================================================= -->
-    <div id="view-demo" class="view-panel hidden">
+        <div id="view-demo" class="view-panel hidden">
       <section id="demo" class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
         <div class="text-center max-w-2xl mx-auto mb-8">
           <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Vista previa interactiva</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Mira cómo transformamos tu operación</h2>
-          <p class="text-sm text-slate-600 mt-2">Elige un caso similar al tuyo y comprueba la diferencia frente a planificar a mano, incluyendo las verificaciones automáticas.</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Simulación de chat, plantilla Excel y solución visual</h2>
+          <p class="text-sm text-slate-600 mt-2">Elige un caso para ver cómo exploramos tus reglas, acordamos el Excel de datos, visualizamos el plan y aplicamos cambios en texto.</p>
         </div>
 
-        <!-- Case Picker -->
+        <!-- Case Picker (NEW ORDER: Reparto, Producción, Turnos, Corte, Minería, Gas) -->
         <div class="flex flex-wrap justify-center gap-2 mb-6">
           <button type="button" data-case="vrp" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-900 text-white shadow-sm">🚚 Reparto en Lima</button>
-          <button type="button" data-case="mining" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">⛏️ Flota Minera</button>
+          <button type="button" data-case="production" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">🏭 Producción</button>
+          <button type="button" data-case="shifts" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">👥 Turnos 48h</button>
+          <button type="button" data-case="cuts" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">📏 Corte sin merma</button>
+          <button type="button" data-case="mining" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">⛏️ Flota minera</button>
           <button type="button" data-case="gas" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">🔥 Cisternas GNL</button>
-          <button type="button" data-case="cuts" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">📏 Corte sin Merma</button>
-          <button type="button" data-case="shifts" class="case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500">👥 Turnos 48h Perú</button>
         </div>
 
         <!-- Demo Card -->
         <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden grid lg:grid-cols-12">
-          <!-- Left: Simulated Chat -->
-          <div class="lg:col-span-6 p-6 bg-slate-50 border-b lg:border-b-0 lg:border-r border-slate-200 flex flex-col justify-between gap-4">
-            <div class="space-y-3">
-              <div class="text-xs font-bold text-slate-500 uppercase tracking-wider">1. Lo que tú nos escribes</div>
-              <div id="demoUserMsg" class="bg-slate-900 text-white rounded-2xl rounded-tr-sm p-4 text-sm leading-relaxed shadow-sm"></div>
-              <div class="text-xs font-bold text-emerald-700 uppercase tracking-wider pt-2">2. Lo que chat2opt te entrega</div>
-              <div id="demoBotMsg" class="bg-white border border-emerald-200 rounded-2xl rounded-tl-sm p-4 text-sm text-slate-800 space-y-2 shadow-sm"></div>
-              <div id="demoMathNote" class="text-xs bg-white border border-slate-200 rounded-xl p-3 text-slate-600"></div>
+          <!-- Left: Animated Conversational Flow + Excel Agreement -->
+          <div class="lg:col-span-6 p-5 sm:p-6 bg-slate-50 border-b lg:border-b-0 lg:border-r border-slate-200 flex flex-col justify-between gap-4">
+            <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-200">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span class="text-xs font-bold text-slate-800">Conversación guiada con chat2opt</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button type="button" id="demoShowAllBtn" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-slate-400 text-[11px] font-semibold text-slate-700">Ver todo</button>
+                <button type="button" id="demoRunBtn" class="px-2.5 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-[11px] font-bold text-slate-950">Reproducir</button>
+              </div>
             </div>
-            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-200">
-              <span id="demoVerifier" class="text-xs font-semibold text-emerald-700 flex items-center gap-1.5"></span>
-              <button type="button" id="demoRunBtn" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-xs transition">
-                Recalcular ejemplo
-              </button>
+
+            <div id="demoChatThread" class="space-y-3 h-[430px] overflow-y-auto pr-1 scroll-smooth"></div>
+
+            <div class="space-y-2 pt-2 border-t border-slate-200">
+              <div id="demoMathNote" class="text-[11px] bg-white border border-slate-200 rounded-xl p-2.5 text-slate-600"></div>
+              <div class="flex items-center justify-between text-xs">
+                <span id="demoVerifier" class="font-semibold text-emerald-700"></span>
+                <span class="text-[11px] text-slate-400">Ejemplo ilustrativo</span>
+              </div>
             </div>
           </div>
 
           <!-- Right: Visual Impact & Breakdown -->
-          <div class="lg:col-span-6 p-6 space-y-4">
+          <div class="lg:col-span-6 p-5 sm:p-6 space-y-4">
             <div class="grid grid-cols-3 gap-2.5" id="demoKpis"></div>
             <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <div id="demoVisualTitle" class="text-xs font-bold text-slate-800">Esquema de solución</div>
+                <div id="demoVisualControls" class="flex items-center gap-1.5"></div>
+              </div>
+              <div id="demoVisualPanel" class="w-full overflow-x-auto"></div>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
               <div id="demoChartTitle" class="text-xs font-bold text-slate-700 mb-2">Comparativa visual</div>
-              <div class="relative h-56">
+              <div class="relative h-40">
                 <canvas id="demoChart"></canvas>
               </div>
             </div>
@@ -608,8 +736,8 @@
     <!-- VIEW 5: CALCULADORA (FLOTA + EFECTO MARGEN ATOPTIMA)      -->
     <!-- ========================================================= -->
     <div id="view-calculadora" class="view-panel hidden">
-      <section id="calculadora" class="bg-slate-900 text-white py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
+      <section id="calculadora" class="bg-slate-900 text-white py-12 sm:py-14">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-10">
           <!-- Fleet Calculator -->
           <div class="grid lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-6 space-y-5">
@@ -653,7 +781,7 @@
                   <div class="text-[11px] text-slate-400 mt-1">Menos combustible y mantenimiento</div>
                 </div>
               </div>
-              <button type="button" data-open-pilot="Diagnóstico Gratis (Validar ahorro flota)" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm transition">
+              <button type="button" data-open-pilot="Diagnóstico gratis (validar ahorro flota)" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm transition">
                 Validar este ahorro con mis datos reales →
               </button>
             </div>
@@ -702,101 +830,68 @@
           </div>
         </div>
       </section>
-    </div>
 
-    <!-- ========================================================= -->
-    <!-- VIEW 6: EQUIPO Y PLANES                                   -->
-    <!-- ========================================================= -->
-    <div id="view-equipo" class="view-panel hidden">
-      <section class="bg-slate-900 text-white py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-3">
-          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Quiénes están detrás</span>
-          <h1 class="text-3xl sm:text-4xl font-extrabold">Experiencia real en operaciones de escala internacional</h1>
-          <p class="text-sm sm:text-base text-slate-300 max-w-3xl">
-            Somos un equipo de profesionales calificados, cada uno con <strong>más de 6 años de experiencia</strong> optimizando problemas complejos en empresas grandes de operación internacional — incluyendo sectores como <strong>courier, farmacia, industria, minería y energía</strong> — con formación de doctorado, maestría y títulos internacionales afines.
-          </p>
-        </div>
-      </section>
-
-      <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-12">
-        <!-- Experience & Research Track Record (NO bragging / updated per user request) -->
-        <div class="grid md:grid-cols-3 gap-6">
-          <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
-            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center"><i data-lucide="globe" class="w-5 h-5"></i></div>
-            <h3 class="font-bold text-slate-900">Trayectoria internacional</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Cada integrante aporta más de 6 años diseñando y poniendo en producción soluciones de optimización para compañías grandes de courier, distribución farmacéutica y logística compleja.</p>
-          </div>
-          <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
-            <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center"><i data-lucide="award" class="w-5 h-5"></i></div>
-            <h3 class="font-bold text-slate-900">Rigor reconocido en el área</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Participación en iniciativas y congresos internacionales de Investigación de Operaciones y analítica aplicada — incluyendo proyectos pro bono en salud (INFORMS) y publicaciones/ponencias (IFORS 2026) con miembros del equipo como Sebastian Granda Altamirano.</p>
-          </div>
-          <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2.5">
-            <div class="w-10 h-10 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center"><i data-lucide="lock" class="w-5 h-5"></i></div>
-            <h3 class="font-bold text-slate-900">Confidencialidad y trato directo</h3>
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Tus datos operativos nunca se exponen ni se comparten con terceros. Ofrecemos acuerdos de confidencialidad (NDA) y acompañamiento cercano desde Lima, Perú.</p>
-          </div>
-        </div>
-
-        <!-- PRICING: PACKAGES + SUBSCRIPTION + CONSULTING/AUDIT -->
-        <div id="planes" class="space-y-8">
+      <section class="bg-slate-50 text-slate-900 py-14 sm:py-16 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <!-- PRICING: PACKAGES + QUOTE-BASED ACTIVE + CONSULTING/AUDIT -->
+        <div id="planes" class="space-y-10">
           <div class="text-center max-w-2xl mx-auto">
-            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Paquetes de uso y acompañamiento</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Paga solo por lo que necesitas, en Soles</h2>
-            <p class="text-sm text-slate-600 mt-1">IGV incluido · sin contratos forzosos · escala desde un paquete puntual hasta una auditoría completa.</p>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Planes y paquetes en soles</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Paga por uso real, sin licencias forzadas</h2>
+            <p class="text-sm text-slate-600 mt-1">IGV incluido · empieza con una prueba guiada y escala cuando tu operación lo necesite.</p>
           </div>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 flex flex-col justify-between shadow-sm card-hover">
               <div>
-                <div class="text-xs font-bold uppercase text-slate-500">Diagnóstico Inicial</div>
+                <div class="text-xs font-bold uppercase text-slate-500">Diagnóstico inicial</div>
                 <div class="text-3xl font-extrabold text-slate-900 mt-2">S/ 0</div>
                 <p class="text-xs text-slate-500 mt-1">1 prueba real con tus datos</p>
                 <ul class="mt-4 space-y-2 text-xs text-slate-700">
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Reunión de entendimiento</li>
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Plan auditado + ahorro estimado</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Reunión exploratoria + plantilla Excel</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Plan auditado y ahorro estimado</li>
                   <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Sin compromiso de compra</li>
                 </ul>
               </div>
               <button type="button" data-open-pilot="Diagnóstico Gratis (S/ 0)" class="mt-6 w-full py-2.5 rounded-xl border border-slate-300 font-semibold text-xs hover:bg-slate-50">Solicitar gratis</button>
             </div>
-            <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 flex flex-col justify-between shadow-sm card-hover">
               <div>
-                <div class="text-xs font-bold uppercase text-emerald-700">Paquete Impulso</div>
-                <div class="text-3xl font-extrabold text-slate-900 mt-2">S/ 49</div>
-                <p class="text-xs text-slate-500 mt-1">5 análisis · pago por paquete</p>
+                <div class="text-xs font-bold uppercase text-emerald-700">Paquete impulso</div>
+                <div class="text-3xl font-extrabold text-slate-900 mt-2">S/ 99</div>
+                <p class="text-xs text-slate-500 mt-1">5 análisis · S/ 19.8 por ejecución</p>
                 <ul class="mt-4 space-y-2 text-xs text-slate-700">
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Ideal para pruebas o picos puntuales</li>
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Rutas, cortes o turnos verificados</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Ideal para picos o validaciones puntuales</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Rutas, producción, cortes o turnos</li>
                   <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Sin vencimiento mensual rígido</li>
                 </ul>
               </div>
-              <button type="button" data-open-pilot="Paquete Impulso (S/ 49 - 5 análisis)" class="mt-6 w-full py-2.5 rounded-xl border border-emerald-500 text-emerald-700 font-semibold text-xs hover:bg-emerald-50">Elegir paquete</button>
+              <button type="button" data-open-pilot="Paquete Impulso (S/ 99 - 5 análisis)" class="mt-6 w-full py-2.5 rounded-xl border border-emerald-500 text-emerald-700 font-semibold text-xs hover:bg-emerald-50">Elegir paquete</button>
             </div>
-            <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 flex flex-col justify-between shadow-sm card-hover">
               <div>
-                <div class="text-xs font-bold uppercase text-emerald-700">Paquete Crecimiento</div>
-                <div class="text-3xl font-extrabold text-slate-900 mt-2">S/ 99</div>
-                <p class="text-xs text-slate-500 mt-1">15 análisis · pago por paquete</p>
+                <div class="text-xs font-bold uppercase text-emerald-700">Paquete crecimiento</div>
+                <div class="text-3xl font-extrabold text-slate-900 mt-2">S/ 269</div>
+                <p class="text-xs text-slate-500 mt-1">15 análisis · S/ 17.9 por ejecución</p>
                 <ul class="mt-4 space-y-2 text-xs text-slate-700">
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Mejor costo por decisión (S/ 6.60 c/u)</li>
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Re-optimización ante cambios</li>
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Reporte listo para tu equipo</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Re-optimización ante cambios en texto</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Visualizaciones listas para tu equipo</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>Ahorro de 25% por análisis</li>
                 </ul>
               </div>
-              <button type="button" data-open-pilot="Paquete Crecimiento (S/ 99 - 15 análisis)" class="mt-6 w-full py-2.5 rounded-xl border border-emerald-500 text-emerald-700 font-semibold text-xs hover:bg-emerald-50">Elegir paquete</button>
+              <button type="button" data-open-pilot="Paquete Crecimiento (S/ 269 - 15 análisis)" class="mt-6 w-full py-2.5 rounded-xl border border-emerald-500 text-emerald-700 font-semibold text-xs hover:bg-emerald-50">Elegir paquete</button>
             </div>
-            <div class="rounded-2xl border-2 border-emerald-500 bg-slate-900 text-white p-6 flex flex-col justify-between shadow-xl">
+            <div class="rounded-2xl border-2 border-emerald-500 bg-slate-900 text-white p-6 sm:p-7 flex flex-col justify-between shadow-xl">
               <div>
-                <div class="text-xs font-bold uppercase text-emerald-400">Operación Activa</div>
-                <div class="text-3xl font-extrabold mt-2">S/ 149 <span class="text-xs font-normal text-slate-400">/ mes</span></div>
-                <p class="text-xs text-slate-300 mt-1">Uso recurrente · sin permanencia</p>
+                <div class="text-xs font-bold uppercase text-emerald-400">Operación activa</div>
+                <div class="text-2xl font-extrabold mt-2 leading-tight">Bajo cotización</div>
+                <p class="text-xs text-emerald-300 font-semibold mt-1">Desde S/ 499 / mes según uso</p>
                 <ul class="mt-4 space-y-2 text-xs text-slate-200">
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>Rutas, scheduling o turnos continuos</li>
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>Enlace privado listo para tu operación</li>
-                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>Soporte directo en Lima</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>Uso continuo ajustado a tu volumen</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>Enlace privado y soporte en Lima</li>
+                  <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>Sin contratos de permanencia larga</li>
                 </ul>
               </div>
-              <button type="button" data-open-pilot="Operación Activa (S/ 149/mes)" class="mt-6 w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-xs">Reservar acceso</button>
+              <button type="button" data-open-pilot="Operación activa (bajo cotización desde S/ 400/mes)" class="mt-6 w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-xs">Solicitar cotización</button>
             </div>
           </div>
 
@@ -809,12 +904,12 @@
               </span>
               <h3 class="text-2xl sm:text-3xl font-extrabold leading-tight">¿Buscas auditar tu operación actual o resolver un desafío único de alto impacto?</h3>
               <p class="text-sm text-slate-300 leading-relaxed max-w-2xl">
-                Si tu empresa opera en <strong>minería, gas, manufactura, logística a gran escala o farmacia</strong>, nuestro equipo de especialistas — con años de experiencia en compañías internacionales y formación académica en las <strong>mejores universidades del mundo</strong> — trabaja contigo bajo acuerdo de confidencialidad (NDA).
+                Si tu empresa opera en <strong>minería, gas, manufactura, logística a gran escala o farmacia</strong>, nuestro equipo — con doctorados, maestrías y títulos en Francia y Perú — trabaja contigo bajo acuerdo de confidencialidad (NDA).
               </p>
               <div class="grid sm:grid-cols-3 gap-3 pt-2 text-xs text-slate-200">
                 <div class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Auditoría matemática de planes y costos actuales</span></div>
                 <div class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Diseño de fábrica, redes y modelos a medida</span></div>
-                <div class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Planes corporativos desde <strong>S/ 490/mes</strong> o proyecto</span></div>
+                <div class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Alcance y presupuesto a medida del proyecto</span></div>
               </div>
             </div>
             <div class="lg:col-span-4 flex flex-col gap-3">
@@ -825,16 +920,19 @@
             </div>
           </div>
         </div>
+        </div>
       </section>
     </div>
 
+    <!-- ========================================================= -->
+    
   </main>
 
   <!-- FOOTER -->
   <footer class="bg-slate-900 text-slate-400 py-7 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
       <div><strong class="text-white">chat<span class="text-emerald-400">2</span>opt</strong> · chat-opt.com · Lima, Perú</div>
-      <div>hola@chat-opt.com · Presentación comercial y técnica para clientes</div>
+      <div>sebastian.grandaa@icloud.com · Presentación comercial y técnica para clientes</div>
     </div>
   </footer>
 
@@ -881,11 +979,11 @@
       {
         id: 'cs-courier',
         category: 'logistica',
-        badge: 'Logística & Courier',
-        title: 'Ruteo de Vehículos con Ventanas de Tiempo (CVRPTW)',
-        subtitle: 'Última milla, 3PL y distribución urbana en Lima',
+        badge: 'Logística y mensajería',
+        title: 'Ruteo de vehículos con ventanas de tiempo',
+        subtitle: 'Última milla, operadores logísticos y distribución urbana en Lima',
         impactTag: '20% – 30% ahorro ref.',
-        challenge: 'Asignar decenas o cientos de pedidos a una flota heterogénea respetando capacidad en kg/m³, tráfico, horarios pactados con el cliente y retorno al depósito — superando con creces el límite de 10 paradas de herramientas gratuitas de mapas.',
+        challenge: 'Asignar cientos de pedidos a una flota heterogénea respetando capacidad en kg/m³, tráfico, horarios pactados con el cliente y retorno al depósito — superando con creces el límite de 10 paradas de herramientas gratuitas de mapas.',
         variables: 'Secuencia de visita por vehículo, asignación pedido–unidad y hora exacta de llegada a cada punto.',
         objective: 'Minimizar la suma de kilómetros/tiempo total, costos fijos de flota y penalidades por tardanza o desbalance de carga.',
         hardConstraints: [
@@ -898,15 +996,39 @@
           'Equilibrar carga y horas trabajadas entre choferes.',
           'Reducir emisiones de CO₂ y cruces por zonas congestionadas.'
         ],
-        complexity: 'NP-hard combinatorio. En el benchmark internacional 12th DIMACS CVRP, motores de referencia alcanzan 2.7% de brecha promedio en 1 minuto en instancias muy grandes y 4.7% con 30,000 puntos.',
-        sourceNote: 'Referencias internacionales: Logtran (retail alimentario) proyecta 20% de reducción en costos de transporte; casos 3PL reportan hasta 30% de ahorro y 20% menos CO₂ (Atoptima). Con 2% de margen neto, bajar 1% costos eleva la utilidad en ~50%.',
+        complexity: 'En pruebas internacionales de gran escala (12th DIMACS), motores de referencia alcanzan 2.7% de brecha promedio en 1 minuto en instancias muy grandes y 4.7% con 30,000 puntos.',
+        sourceNote: 'Referencias internacionales: Logtran (retail alimentario) proyecta 20% de reducción en costos de transporte; operadores logísticos reportan hasta 30% de ahorro y 20% menos CO₂ (Atoptima). Con 2% de margen neto, bajar 1% costos eleva la utilidad en ~50%.',
+        sourceUrl: 'https://atoptima.com/blog/'
+      },
+      {
+        id: 'cs-pickup-delivery',
+        category: 'logistica',
+        badge: 'Logística y mensajería',
+        title: 'Recolección y entrega entre puntos',
+        subtitle: 'Envíos origen–destino, logística inversa y traslados entre sedes',
+        impactTag: 'Menos kilómetros en vacío',
+        challenge: 'Coordinar vehículos que deben recoger carga en un punto y entregarla en otro destino asignado, sin cruzar órdenes, respetando capacidad a bordo y horarios acordados tanto en recojo como en entrega.',
+        variables: 'Qué vehículo atiende cada pareja origen–destino, orden exacto de paradas y hora estimada de recojo y entrega.',
+        objective: 'Minimizar kilómetros recorridos en vacío, horas de espera y uso innecesario de flota externa o viajes extra.',
+        hardConstraints: [
+          'Cada pedido se recoge antes de ser entregado y por el mismo vehículo.',
+          'La carga simultánea a bordo nunca supera la capacidad de peso ni volumen.',
+          'Se respetan las ventanas horarias pactadas tanto en origen como en destino.',
+          'Tiempo máximo de permanencia en ruta para carga sensible o prioritaria.'
+        ],
+        softConstraints: [
+          'Agrupar recojos y entregas en la misma zona para evitar cruces por la ciudad.',
+          'Balancear la cantidad de servicios y kilómetros entre unidades.'
+        ],
+        complexity: 'Al acoplar cada recojo con su entrega correspondiente, las combinaciones inválidas superan rápidamente a las válidas si se planifica a mano o en hojas de cálculo.',
+        sourceNote: 'Aplica a mensajería punto a punto, recojo de devoluciones, traslado de muestras clínicas entre laboratorios y abastecimiento entre tiendas o sucursales.',
         sourceUrl: 'https://atoptima.com/blog/'
       },
       {
         id: 'cs-pharma',
         category: 'salud',
-        badge: 'Farmacia & Salud',
-        title: 'Cadena de Frío y Abastecimiento Farmacéutico',
+        badge: 'Farmacia y salud',
+        title: 'Cadena de frío y abastecimiento farmacéutico',
         subtitle: 'Distribución crítica a clínicas, hospitales y boticas',
         impactTag: 'Cero quiebres térmicos',
         challenge: 'Las entregas farmacéuticas exigen ventanas de recepción muy estrictas, vehículos refrigerados con compatibilidad de temperatura y trazabilidad total. Un retraso puede inutilizar un lote completo o afectar la atención de pacientes.',
@@ -922,42 +1044,18 @@
           'Minimizar tiempo de espera en muelles de descarga.',
           'Agrupar paradas por zona para contingencias.'
         ],
-        complexity: 'VRPTW multi-compartimento con restricciones de precedencia y vida útil (NP-hard). Exige validación determinística de cada ventana temporal.',
-        sourceNote: 'Nuestro equipo combina experiencia operativa en empresas grandes de farmacia con investigación aplicada en Investigación de Operaciones para salud (ej. proyectos pro bono INFORMS y ponencias IFORS 2026).',
+        complexity: 'Ruteo multi-compartimento con restricciones de precedencia y vida útil. Exige validación determinística de cada ventana temporal.',
+        sourceNote: 'Nuestro equipo combina experiencia operativa en empresas grandes de farmacia con investigación aplicada en Investigación de Operaciones para salud.',
         sourceUrl: 'https://connect.informs.org/probonoanalytics/our-work'
-      },
-      {
-        id: 'cs-mining',
-        category: 'energia',
-        badge: 'Minería & Energía',
-        title: 'Despacho y Acarreo de Flota Minera',
-        subtitle: 'Asignación de volquetes, palas y frentes de carguío',
-        impactTag: 'Ref. USD 0.72/TM',
-        challenge: 'El carguío y acarreo representa uno de los mayores costos operativos en minería superficial. Una mala asignación genera colas de volquetes frente a las palas, consumo excesivo de combustible y subutilización de equipos.',
-        variables: 'Asignación de cada volquete a frente/pala en cada ciclo y volumen transportado hacia chancadora o botadero.',
-        objective: 'Minimizar costo por tonelada transportada, tiempos de espera en cola y consumo de combustible cumpliendo metas de producción y ley de mineral.',
-        hardConstraints: [
-          'Capacidad de carga de cada volquete y tasa de atención de la pala.',
-          'Compatibilidad geométrica/operativa equipo–frente.',
-          'Metas de mezcla (blending) de ley de mineral por periodo.',
-          'Disponibilidad por mantenimiento preventivo.'
-        ],
-        softConstraints: [
-          'Estabilidad de asignación para reducir re-despachos innecesarios.',
-          'Balance de desgaste y kilometraje entre unidades.'
-        ],
-        complexity: 'Problema dinámico de asignación y secuenciamiento con colas acopladas y restricciones operativas estrictas.',
-        sourceNote: 'Referencia Perú: en Mina Corihuarmi se reportaron costos de carguío y acarreo de USD 0.72/TM motivando optimización matemática de flota (ALICIA / CONCYTEC – UNI).',
-        sourceUrl: 'https://alicia.concytec.gob.pe/vufind/Record/UUNI_cfad8c236e1430a042abdc4bd2a6cfd2'
       },
       {
         id: 'cs-gas',
         category: 'energia',
-        badge: 'Gas Natural & GNL',
-        title: 'Despacho de Cisternas e Inventario (IRP)',
+        badge: 'Gas natural y GNL',
+        title: 'Despacho de cisternas e inventario',
         subtitle: 'Continuidad energética para plantas industriales',
         impactTag: 'Red 730 km · 1,540 MMPCD',
-        challenge: 'En distribución virtual de GNL/GNC, cada cliente tiene una tasa de consumo y capacidad de tanque distintas. El objetivo es nunca dejar una planta sin gas (quiebre de suministro) sin enviar cisternas medio vacías.',
+        challenge: 'En distribución de GNL/GNC, cada cliente tiene una tasa de consumo y capacidad de tanque distintas. El objetivo es nunca dejar una planta sin gas (quiebre de suministro) ni enviar cisternas medio vacías.',
         variables: 'Cuándo visitar cada planta, volumen a descargar por viaje y secuencia de entregas desde el punto de carga.',
         objective: 'Minimizar costo total de transporte (fijo por viaje + variable por km) evitando inventarios críticos.',
         hardConstraints: [
@@ -970,7 +1068,7 @@
           'Nivelar la salida diaria de cisternas para evitar cuellos de botella en carga.',
           'Priorizar clientes con mayor consumo proyectado.'
         ],
-        complexity: 'Inventory-Routing Problem (IRP): acopla decisiones de inventario multi-periodo con ruteo vehicular (NP-hard).',
+        complexity: 'Acopla decisiones de inventario multi-periodo con ruteo vehicular.',
         sourceNote: 'Contexto Perú (OSINERGMIN): el sistema de transporte Camisea opera un ducto de gas natural de 730 km con 1,540 MMPCD de capacidad total (920 MMPCD mercado interno + 620 MMPCD exportación) y un poliducto de LGN de 557 km a Pisco.',
         sourceUrl: 'https://www.osinergmin.gob.pe/seccion/centro_documental/gas_natural/Documentos/Publicaciones/Osinergmin-boletin-gas-natural-2022-I.pdf'
       },
@@ -978,7 +1076,7 @@
         id: 'cs-cutting',
         category: 'industria',
         badge: 'Manufactura',
-        title: 'Corte de Materiales sin Merma (Cutting Stock 1D)',
+        title: 'Corte de materiales sin merma',
         subtitle: 'Perfiles de aluminio, acero, vidrio, madera o bobinas',
         impactTag: 'Menos barras por lote',
         challenge: 'Dada una lista de piezas de distintas longitudes y barras estándar de almacén (p. ej. 600 cm), agrupar los cortes "al ojo" genera sobrantes inutilizables que erosionan directamente el margen de cada pedido.',
@@ -993,7 +1091,7 @@
           'Agrupar patrones similares para acelerar la preparación en taller.',
           'Priorizar consumo de stock de retazos existentes.'
         ],
-        complexity: 'Bin Packing / Cutting Stock NP-hard. Con decenas de medidas distintas, el número de patrones válidos crece exponencialmente.',
+        complexity: 'Con decenas de medidas distintas, el número de patrones válidos crece exponencialmente.',
         sourceNote: 'Referencia clásica de optimización industrial: incluso ahorrar 1 barra de cada 5 por lote representa una mejora directa de ~20% en costo de materia prima.',
         sourceUrl: 'https://atoptima.com/blog/'
       },
@@ -1001,35 +1099,35 @@
         id: 'cs-scheduling',
         category: 'industria',
         badge: 'Manufactura',
-        title: 'Programación de Planta (Flow Shop / Job Shop)',
+        title: 'Programación de producción',
         subtitle: 'Secuenciamiento de máquinas, órdenes y cambios de formato',
         impactTag: 'Menos tiempos muertos',
         challenge: 'Decidir en qué máquina y en qué orden procesar cada orden de producción cuando existen precedencias, calendarios distintos por turno y tiempos de limpieza/cambio de formato dependientes de la secuencia.',
-        variables: 'Hora de inicio y fin de cada operación y máquina asignada (Flexible Job Shop — FJSP).',
-        objective: 'Minimizar el tiempo total de fabricación (makespan), retrasos ponderados frente a fechas de entrega y costos de changeover.',
+        variables: 'Hora de inicio y fin de cada operación y máquina asignada.',
+        objective: 'Minimizar el tiempo total de fabricación, tiempo máximo, retrasos ponderados frente a fechas de entrega y costos de cambio de formato.',
         hardConstraints: [
           'Fechas de liberación (disponibilidad de materia prima) y entrega.',
           'Precedencias tecnológicas entre etapas de una misma orden.',
           'No solapamiento en una misma máquina o recurso compartido.',
-          'Tiempos de setup/cambio dependientes de la secuencia.'
+          'Tiempos de cambio de formato según la secuencia de producción.'
         ],
         softConstraints: [
           'Agrupar lotes de color/formato similar para ahorrar limpiezas.',
           'Mantener carga balanceada entre líneas paralelas.'
         ],
-        complexity: 'Inspirado en el catálogo industrial de Hexaly: la programación de producción combina variables discretas y continuas con alta interdependencia temporal.',
-        sourceNote: 'Referencia metodológica: Hexaly — Scheduling de producción (release/due dates, precedencias, setups, flexibilidad de máquinas y calendarios de recursos).',
+        complexity: 'La programación de producción combina variables discretas y continuas con alta interdependencia temporal.',
+        sourceNote: 'Referencia metodológica: Hexaly — Programación de producción (fechas de inicio y entrega, precedencias, cambios de formato, flexibilidad de equipos y calendarios de recursos).',
         sourceUrl: 'https://www.hexaly.com/production-scheduling'
       },
       {
         id: 'cs-shifts',
         category: 'personas',
-        badge: 'Fuerza Laboral',
-        title: 'Programación de Turnos (Workforce Scheduling)',
+        badge: 'Fuerza laboral',
+        title: 'Programación de turnos de trabajo',
         subtitle: 'Cobertura exacta respetando el tope legal de 48h en Perú',
         impactTag: '100% cumplimiento legal',
         challenge: 'Armar horarios semanales o mensuales cubriendo picos de demanda por franja horaria mientras se respetan descansos obligatorios, habilidades requeridas, vacaciones y el límite legal de 48 horas semanales.',
-        variables: 'Asignación binaria colaborador–día–turno y horas extraordinarias permitidas (si aplican).',
+        variables: 'Asignación colaborador–día–turno y horas extraordinarias permitidas (si aplican).',
         objective: 'Minimizar déficit de cobertura, horas extras innecesarias y desviaciones respecto a las preferencias del equipo.',
         hardConstraints: [
           'Cobertura mínima requerida por rol/habilidad y franja horaria.',
@@ -1042,14 +1140,14 @@
           'Estabilidad de horarios para mejorar clima laboral.'
         ],
         complexity: 'En pruebas de 2026 (ConstraintBench), los chats de IA puros solo lograron 0.8% de factibilidad en asignación de personal. La optimización matemática es indispensable.',
-        sourceNote: 'Benchmark de validación: ConstraintBench (feb 2026) — Crew Assignment es uno de los problemas donde más fallan los modelos de lenguaje sin motor formal.',
+        sourceNote: 'Benchmark de validación: ConstraintBench (feb 2026) — La asignación de personal es uno de los problemas donde más fallan los modelos de lenguaje sin motor formal.',
         sourceUrl: 'https://arxiv.org/html/2602.22465v2'
       },
       {
         id: 'cs-line-balancing',
         category: 'industria',
-        badge: 'Producción & Scheduling',
-        title: 'Balanceo de Líneas de Ensamble (SALBP)',
+        badge: 'Producción y planta',
+        title: 'Balanceo de líneas de ensamble',
         subtitle: 'Eliminar cuellos de botella y mejorar el ritmo de planta',
         impactTag: 'Mayor productividad',
         challenge: 'Cuando las tareas no se reparten de forma equilibrada entre estaciones de trabajo, unas personas quedan saturadas mientras otras esperan material. El ritmo real de toda la planta termina limitado por la estación más lenta.',
@@ -1064,38 +1162,38 @@
           'Agrupar tareas similares para reducir fatiga y desplazamientos.',
           'Balancear la carga de trabajo entre operarios (equidad ergonómica).'
         ],
-        complexity: 'Problema NP-hard clásico de manufactura esbelta y diseño industrial. Al crecer las tareas y precedencias, las asignaciones empíricas dejan pérdidas de eficiencia ocultas.',
+        complexity: 'Al crecer las tareas y precedencias, las asignaciones empíricas dejan pérdidas de eficiencia ocultas.',
         sourceNote: 'Catálogo industrial estándar de Investigación de Operaciones (referencia: Hexaly — Assembly Line Balancing).',
         sourceUrl: 'https://www.hexaly.com/production-scheduling'
       },
       {
         id: 'cs-lot-sizing',
         category: 'industria',
-        badge: 'Producción & Scheduling',
-        title: 'Planificación de Lotes e Inventario (Lot Sizing / MRP)',
+        badge: 'Producción y planta',
+        title: 'Planificación de lotes e inventario',
         subtitle: 'Cuándo y cuánto producir en horizontes multi-periodo',
         impactTag: 'Menos capital inmovilizado',
         challenge: 'Producir lotes muy grandes reduce cambios de formato pero dispara el costo de almacenaje y capital atrapado; producir lotes muy pequeños multiplica paradas de máquina y riesgo de quiebre de stock.',
-        variables: 'Cantidad a producir, inventario final y activación de cambio de formato (setup) por producto y periodo (día/semana).',
-        objective: 'Minimizar la suma de costos de preparación (setup), mantenimiento de inventario, producción y penalidades por demanda no atendida.',
+        variables: 'Cantidad a producir, inventario final y activación de cambio de formato por producto y periodo (día/semana).',
+        objective: 'Minimizar la suma de costos de preparación de línea, mantenimiento de inventario, producción y penalidades por demanda no atendida.',
         hardConstraints: [
           'Balance de inventario periodo a periodo (inventario previo + producción = demanda + inventario final).',
           'Capacidad disponible de planta, turnos y materias primas críticas.',
-          'Tamaños mínimos de lote y tiempos de entrega (lead times).'
+          'Tamaños mínimos de lote y tiempos de reposición.'
         ],
         softConstraints: [
           'Nivelar la carga de producción para evitar picos de horas extras.',
           'Mantener stock de seguridad frente a incertidumbre en ventas.'
         ],
-        complexity: 'Modelo dinámico multi-periodo (NP-hard en versión capacitada multi-ítem). Se resuelve también bajo incertidumbre cuando la demanda varía.',
+        complexity: 'Modelo dinámico multi-periodo bajo incertidumbre cuando la demanda varía.',
         sourceNote: 'Enfoque profesional que une planificación estática, dinámica (rolling horizon) y protección frente a incertidumbre de demanda.',
         sourceUrl: 'https://www.hexaly.com/production-scheduling'
       },
       {
         id: 'cs-facility-layout',
         category: 'fabrica',
-        badge: 'Diseño de Fábrica',
-        title: 'Diseño de Planta y Distribución Física (Facility Layout)',
+        badge: 'Diseño de fábrica',
+        title: 'Diseño de planta y distribución física',
         subtitle: 'Ubicación óptima de máquinas, celdas y zonas operativas',
         impactTag: 'Menos flujos internos',
         challenge: 'Una distribución física heredada del crecimiento histórico genera miles de metros innecesarios de montacargas, esperas entre celdas y riesgos de cruce. Reubicar estaciones o diseñar una nueva nave con criterio matemático ahorra costos durante años.',
@@ -1110,19 +1208,19 @@
           'Facilitar supervisión visual y cercanía entre procesos afines.',
           'Dejar holgura modular para futuras ampliaciones de capacidad.'
         ],
-        complexity: 'Quadratic Assignment Problem (QAP) — uno de los problemas combinatorios más exigentes de la Investigación de Operaciones.',
+        complexity: 'Problema combinatorio de ubicación con restricciones espaciales y flujos acoplados.',
         sourceNote: 'Aplicable tanto a rediseño de fábricas existentes como a nuevos proyectos greenfield de manufactura y centros de distribución.',
         sourceUrl: 'https://atoptima.com/blog/'
       },
       {
         id: 'cs-warehouse',
         category: 'logistica',
-        badge: 'Logística & Almacén',
-        title: 'Slotting y Picking de Almacén (Order Picking)',
-        subtitle: 'Ubicación inteligente de SKUs y rutas internas eficientes',
+        badge: 'Logística y almacén',
+        title: 'Ubicación de productos y rutas internas de almacén',
+        subtitle: 'Reduce tiempos de preparación y errores de despacho',
         impactTag: 'Pedidos preparados más rápido',
         challenge: 'En almacenes y centros de distribución, los operarios dedican la mayor parte de su jornada a caminar entre pasillos. Colocar los productos sin criterio de rotación ni afinidad multiplica tiempos de preparación y errores en despacho.',
-        variables: 'Asignación SKU–ubicación (slotting), agrupación de pedidos (batching) y ruta exacta del operario dentro del almacén.',
+        variables: 'Asignación de producto a ubicación, agrupación de pedidos y ruta exacta del operario dentro del almacén.',
         objective: 'Minimizar la distancia/tiempo total de recorrido y maximizar pedidos despachados por turno sin congestión en pasillos.',
         hardConstraints: [
           'Capacidad física y peso permitido por estantería o nivel.',
@@ -1133,9 +1231,33 @@
           'Ubicar juntos productos que suelen pedirse en la misma orden.',
           'Evitar congestión simultánea de operarios en el mismo pasillo.'
         ],
-        complexity: 'Acopla asignación de ubicaciones con secuenciamiento tipo ruta (NP-hard). Excelente ejemplo de optimización estática y dinámica.',
-        sourceNote: 'Referencia del sector logístico (ej. Atoptima): optimizar picking y gestión de flota reduce costos operativos y tiempos de despacho desde el primer mes.',
+        complexity: 'Acopla asignación de ubicaciones con secuenciamiento tipo ruta. Excelente ejemplo de optimización estática y dinámica.',
+        sourceNote: 'Referencia del sector logístico (ej. Atoptima): optimizar la preparación de pedidos y gestión de flota reduce costos operativos y tiempos de despacho desde el primer mes.',
         sourceUrl: 'https://atoptima.com/blog/'
+      },
+      {
+        id: 'cs-mining',
+        category: 'energia',
+        badge: 'Minería y energía',
+        title: 'Despacho y acarreo de flota minera',
+        subtitle: 'Asignación de volquetes, palas y frentes de carguío',
+        impactTag: 'Ref. USD 0.72/TM',
+        challenge: 'El carguío y acarreo representa uno de los mayores costos operativos en minería superficial. Una mala asignación genera colas de volquetes frente a las palas, consumo excesivo de combustible y subutilización de equipos.',
+        variables: 'Asignación de cada volquete a frente/pala en cada ciclo y volumen transportado hacia chancadora o botadero.',
+        objective: 'Minimizar costo por tonelada transportada, tiempos de espera en cola y consumo de combustible cumpliendo metas de producción y ley de mineral.',
+        hardConstraints: [
+          'Capacidad de carga de cada volquete y tasa de atención de la pala.',
+          'Compatibilidad geométrica/operativa equipo–frente.',
+          'Metas de mezcla de ley de mineral por periodo.',
+          'Disponibilidad por mantenimiento preventivo.'
+        ],
+        softConstraints: [
+          'Estabilidad de asignación para reducir re-despachos innecesarios.',
+          'Balance de desgaste y kilometraje entre unidades.'
+        ],
+        complexity: 'Problema dinámico de asignación y secuenciamiento con colas acopladas y restricciones operativas estrictas.',
+        sourceNote: 'Referencia Perú: en Mina Corihuarmi se reportaron costos de carguío y acarreo de USD 0.72/TM motivando optimización matemática de flota (ALICIA / CONCYTEC – UNI).',
+        sourceUrl: 'https://alicia.concytec.gob.pe/vufind/Record/UUNI_cfad8c236e1430a042abdc4bd2a6cfd2'
       }
     ];
 
@@ -1144,9 +1266,7 @@
     // =========================================================================
     const CASES = {
       vrp: {
-        user: 'Tenemos 2 furgones en San Isidro (100 kg c/u) y 8 entregas en Miraflores, Surco, San Borja, Lince y Callao con horarios estrictos. ¿Cómo organizamos las rutas?',
-        bot: 'Preparamos <strong>2 rutas balanceadas</strong> cumpliendo todas las ventanas horarias y la capacidad de cada unidad. Evitas cruces innecesarios por Lima.',
-        mathNote: 'Modelo: CVRPTW · Objetivo: min distancia total · Reglas duras: capacidad ≤ 100 kg y ventanas horarias estrictas.',
+        mathNote: 'Enfoque: Reparto con horarios · Objetivo: minimizar kilómetros totales · Reglas: capacidad de carga y ventanas horarias pactadas.',
         verifier: '✓ 0 sobrecargas · 0 horarios incumplidos',
         kpis: [
           { label: 'Plan manual', value: '54.6 km' },
@@ -1154,83 +1274,143 @@
           { label: 'Reducción', value: '-23%' }
         ],
         chartTitle: 'Distancia total diaria (km)',
-        chart: { labels: ['Ruta manual', 'chat2opt (Óptimo)'], values: [54.6, 41.8], colors: ['#94A3B8', '#10B981'] },
+        chart: { labels: ['Plan manual', 'chat2opt (Óptimo)'], values: [54.6, 41.8], colors: ['#94A3B8', '#10B981'] },
         details: [
-          'Furgón 1 (85/100 kg): San Isidro → San Borja → La Victoria → Lince → Jesús María',
-          'Furgón 2 (100/100 kg): San Isidro → Miraflores → Surco → Magdalena → Callao'
+          '<strong>Unidad 1 (740 kg):</strong> Base D → C1 → C2 → C3 → C4 → Base D',
+          '<strong>Unidad 2 (750 kg):</strong> Base D → C8 → C7 → C6 → C5 → Base D'
+        ],
+        chat: [
+          { role: 'user', tag: 'Inicio', text: 'Tengo 2 furgones en Lima y 8 entregas con horarios pactados. ¿Me ayudan a ordenar las rutas para gastar menos combustible?' },
+          { role: 'bot', tag: 'Exploración', text: 'Claro. Para armar un plan realista necesito saber: <strong>¿qué capacidad máxima lleva cada furgón?</strong> y <strong>¿el regreso a la base es obligatorio antes de cierta hora?</strong>' },
+          { role: 'user', tag: 'Reglas', text: 'Sí, cada unidad carga hasta 800 kg y deben volver antes de las 4:00 p. m.' },
+          { role: 'bot', tag: 'Plantilla Excel', text: 'Perfecto. Acordamos una plantilla simple en Excel para que la llenes con tus pedidos reales y nos la envíes:', excel: { cols: ['Cliente', 'Peso (kg)', 'Ventana'], rows: [['C1', '180', '8:00–10:00'], ['C2', '220', '9:00–11:00'], ['C3', '150', '10:00–12:00'], ['C5', '210', '10:00–12:00']] } },
+          { role: 'bot', tag: 'Solución lista', text: 'Con tu Excel generamos <strong>2 rutas sin cruces</strong>: bajas de <strong>54.6 km a 41.8 km (-23%)</strong> cumpliendo todos los horarios. Revisa el grafo de nodos a la derecha.' },
+          { role: 'user', tag: 'Ajuste en texto', text: '¿Qué pasa si el cliente C5 avisa que ahora solo recibe de 11:00 a 13:00?' },
+          { role: 'bot', tag: 'Actualizado', text: 'Listo: movimos C5 al cierre de la Unidad 2 y el plan sigue siendo factible en <strong>41.8 km</strong>, sin afectar el resto de entregas.' }
         ]
       },
-      mining: {
-        user: 'Queremos asignar 3 volquetes de 35 TM a 6 frentes de carguío minimizando tiempos de espera y costo de acarreo.',
-        bot: 'Distribuimos la carga entre los 6 frentes reduciendo tiempos muertos y combustible (ref. Perú: costos de <strong>USD 0.72/TM</strong> en carguío y acarreo, Corihuarmi / UNI).',
-        mathNote: 'Modelo: Asignación de flota minera · Objetivo: min costo/TM y cola en pala · Regla dura: capacidad ≤ 35 TM por unidad.',
-        verifier: '✓ Ciclo balanceado · Capacidad respetada',
+      production: {
+        mathNote: 'Enfoque: Secuenciación de órdenes en planta · Objetivo: terminar todo el lote en el menor tiempo posible respetando precedencias.',
+        verifier: '✓ 0 choques en máquina · 100% órdenes a tiempo',
         kpis: [
-          { label: 'Flota activa', value: '3 volquetes' },
-          { label: 'Frentes', value: '6 puntos' },
-          { label: 'Mejora est.', value: 'Menor cola' }
+          { label: 'Plan manual', value: '14 h' },
+          { label: 'chat2opt', value: '10 h' },
+          { label: 'Tiempo ganado', value: '-28.6%' }
         ],
-        chartTitle: 'Tonelaje asignado por unidad (TM)',
-        chart: { labels: ['Volquete 01', 'Volquete 02', 'Volquete 03'], values: [32, 35, 28], colors: ['#0F172A', '#10B981', '#F59E0B'] },
+        chartTitle: 'Duración total de fabricación (horas)',
+        chart: { labels: ['Plan manual', 'chat2opt (Óptimo)'], values: [14, 10], colors: ['#94A3B8', '#10B981'] },
         details: [
-          'Volquete 01 (32/35 TM): Frente Norte N1 + Frente Norte N2',
-          'Volquete 02 (35/35 TM): Frente Este E1 + Frente Sur S1',
-          'Volquete 03 (28/35 TM): Frente Oeste O1 + Stock Mineral B'
-        ]
-      },
-      gas: {
-        user: 'Organiza el despacho de 2 cisternas GNL desde Lurín a 5 plantas industriales garantizando continuidad operativa.',
-        bot: 'Programamos los viajes y ventanas de descarga evitando quiebres de suministro (ecosistema Perú: red de <strong>730 km</strong> y <strong>1,540 MMPCD</strong>, OSINERGMIN).',
-        mathNote: 'Modelo: Despacho e Inventario (IRP) · Objetivo: min tiempo de ciclo · Regla dura: stock mínimo en cada planta.',
-        verifier: '✓ 100% plantas abastecidas a tiempo',
-        kpis: [
-          { label: 'Cisternas', value: '2 unidades' },
-          { label: 'Plantas', value: '5 clientes' },
-          { label: 'Retrasos', value: '0' }
+          '<strong>Línea A (Corte/Preparado):</strong> OP-101 → OP-103 → OP-105',
+          '<strong>Línea B (Ensamble) y C (Acabado):</strong> solapan tareas en paralelo eliminando 4 horas de espera.'
         ],
-        chartTitle: 'Tiempo total de ciclo estimado (h)',
-        chart: { labels: ['Despacho manual', 'chat2opt (Óptimo)'], values: [14.5, 11.2], colors: ['#94A3B8', '#0EA5E9'] },
-        details: [
-          'Cisterna A: Lurín → Villa → Ate → Huachipa',
-          'Cisterna B: Lurín → Chilca → Cañete'
-        ]
-      },
-      cuts: {
-        user: 'Necesito cortar 13 piezas de aluminio de barras estándar de 600 cm desperdiciando lo menos posible.',
-        bot: 'Agrupamos los cortes de forma óptima en solo <strong>4 barras</strong> aprovechando al máximo cada centímetro de material.',
-        mathNote: 'Modelo: Cutting Stock 1D / Bin Packing · Objetivo: min número de barras · Regla dura: suma por barra ≤ 600 cm.',
-        verifier: '✓ Medidas exactas · 0 sobrecortes',
-        kpis: [
-          { label: 'Método manual', value: '5 barras' },
-          { label: 'chat2opt', value: '4 barras' },
-          { label: 'Ahorro material', value: '1 barra/lote' }
-        ],
-        chartTitle: 'Aprovechamiento por barra (cm de 600)',
-        chart: { labels: ['Barra 1', 'Barra 2', 'Barra 3', 'Barra 4'], values: [600, 585, 570, 495], colors: ['#10B981', '#10B981', '#10B981', '#0F172A'] },
-        details: [
-          'Barra 1 (600/600 cm): 240 + 210 + 150',
-          'Barra 2 (585/600 cm): 180 + 180 + 150 + 75'
+        chat: [
+          { role: 'user', tag: 'Inicio', text: 'En planta tenemos 6 órdenes que pasan por 3 líneas (Preparado, Ensamble y Acabado). Siempre se acumulan colas y entregamos tarde.' },
+          { role: 'bot', tag: 'Exploración', text: 'Revisemos tus restricciones clave: <strong>¿todas las órdenes siguen la misma secuencia?</strong> y <strong>¿hay tiempos de limpieza al cambiar de producto?</strong>' },
+          { role: 'user', tag: 'Reglas', text: 'Cada orden tiene su propia ruta por línea y no podemos tener dos trabajos en la misma máquina a la vez.' },
+          { role: 'bot', tag: 'Plantilla Excel', text: 'Te dejamos esta estructura en Excel para que cargues tus órdenes y duraciones:', excel: { cols: ['Orden', 'Línea', 'Duración'], rows: [['OP-101', 'A → B → C', '2h · 3h · 2h'], ['OP-102', 'B → C', '2h · 2h'], ['OP-103', 'A → C', '3h · 2h'], ['OP-104', 'A → B', '2h · 2h']] } },
+          { role: 'bot', tag: 'Solución lista', text: 'Ordenamos las 6 órdenes en un <strong>cronograma Gantt</strong> que baja el tiempo total de <strong>14 h a 10 h (-28.6%)</strong>. Compara ambos modos a la derecha.' },
+          { role: 'user', tag: 'Ajuste en texto', text: '¿Por qué OP-103 inicia antes que OP-104 en la Línea A?' },
+          { role: 'bot', tag: 'Explicación', text: 'Porque OP-103 libera trabajo para Acabado antes, evitando tiempos muertos en la Línea C al final del turno.' }
         ]
       },
       shifts: {
-        user: 'Arma el horario semanal de mis 5 colaboradores cubriendo la demanda diaria y sin pasar de 48 horas por persona.',
-        bot: 'Todos los días quedan cubiertos de forma equitativa, respetando el tope legal de <strong>48 horas semanales</strong> en Perú.',
-        mathNote: 'Modelo: Workforce Scheduling · Objetivo: min desbalance y cobertura exacta · Regla dura: ≤ 48 h/semana.',
-        verifier: '✓ Cumplimiento legal 48h · 0 huecos',
+        mathNote: 'Enfoque: Planificación semanal de turnos · Objetivo: cubrir la demanda diaria respetando el límite legal de 48 horas por persona.',
+        verifier: '✓ Todos ≤ 48 h semanales · cobertura 100%',
         kpis: [
-          { label: 'Equipo', value: '5 personas' },
-          { label: 'Tope semanal', value: '48 h máx' },
-          { label: 'Cobertura', value: '100%' }
+          { label: 'Horas totales', value: '176 h' },
+          { label: 'Máx. por persona', value: '40 h' },
+          { label: 'Incumplimientos', value: '0' }
         ],
         chartTitle: 'Horas semanales asignadas por persona',
-        chart: { labels: ['Ana', 'Carlos', 'Diego', 'Lucía', 'Mateo'], values: [40, 40, 32, 32, 32], colors: ['#0F172A', '#0F172A', '#10B981', '#10B981', '#10B981'] },
+        chart: { labels: ['Ana', 'Carlos', 'Diego', 'Lucía', 'Mateo'], values: [40, 40, 32, 32, 32], colors: ['#10B981', '#10B981', '#0EA5E9', '#0EA5E9', '#0EA5E9'] },
         details: [
-          'Lunes a Jueves: 3 personas/día · Viernes y Sábado: 4 personas/día · Domingo: 2 personas'
+          '<strong>Cobertura exacta:</strong> Lun–Jue 3 personas · Vie–Sáb 4 personas · Dom 2 personas.',
+          'Cumple descansos semanales sin pagar horas extra innecesarias.'
+        ],
+        chat: [
+          { role: 'user', tag: 'Inicio', text: 'Necesito armar los turnos semanales de 5 personas respetando las 48 horas máximas y los picos de viernes y sábado.' },
+          { role: 'bot', tag: 'Exploración', text: '¿Cuántas personas necesitas cada día y alguien tiene días bloqueados por descanso o estudios?' },
+          { role: 'user', tag: 'Reglas', text: 'Necesito 3 de lunes a jueves, 4 viernes y sábado, y 2 el domingo. Ana no trabaja fines de semana.' },
+          { role: 'bot', tag: 'Plantilla Excel', text: 'Acordamos esta tabla en Excel para llenar disponibilidad y requerimiento diario:', excel: { cols: ['Persona', 'Máx. hrs', 'Restricción'], rows: [['Ana', '40 h', 'Sin sáb/dom'], ['Carlos', '40 h', 'Sin dom'], ['Diego', '32 h', 'Flexible'], ['Lucía / Mateo', '32 h', 'Flexible']] } },
+          { role: 'bot', tag: 'Solución lista', text: 'Generamos la malla semanal completa (<strong>176 h</strong>) con <strong>0 excesos legales</strong> y carga equilibrada.' },
+          { role: 'user', tag: 'Ajuste en texto', text: '¿Qué hago si Mateo pide permiso el sábado?' },
+          { role: 'bot', tag: 'Actualizado', text: 'Reasignamos a Diego al sábado (sube a 40 h, sigue dentro del límite) y el domingo se mantiene cubierto.' }
+        ]
+      },
+      cuts: {
+        mathNote: 'Enfoque: Corte lineal sin desperdicio · Objetivo: usar la menor cantidad de barras estándar de 600 cm.',
+        verifier: '✓ 13 piezas exactas · 93.8% aprovechamiento',
+        kpis: [
+          { label: 'Plan manual', value: '5 barras' },
+          { label: 'chat2opt', value: '4 barras' },
+          { label: 'Uso material', value: '93.8%' }
+        ],
+        chartTitle: 'Aprovechamiento de material (%)',
+        chart: { labels: ['Manual (5 barras)', 'chat2opt (4 barras)'], values: [75.0, 93.8], colors: ['#94A3B8', '#10B981'] },
+        details: [
+          '<strong>Patrón B1:</strong> 240 + 210 + 150 = 600 cm (0 cm merma)',
+          '<strong>Patrón B2–B4:</strong> completan las 13 piezas ahorrando 1 barra completa.'
+        ],
+        chat: [
+          { role: 'user', tag: 'Inicio', text: 'Tenemos barras de 6 metros y un pedido de 13 cortes distintos. Siempre nos sobra demasiado retazo.' },
+          { role: 'bot', tag: 'Exploración', text: '¿Todas las barras disponibles miden 600 cm? ¿Debemos descontar espesor de sierra entre cada corte?' },
+          { role: 'user', tag: 'Reglas', text: 'Sí, barras de 600 cm. Por ahora asumimos corte exacto.' },
+          { role: 'bot', tag: 'Plantilla Excel', text: 'Envíanos tu lista de cortes en este formato simple de Excel:', excel: { cols: ['Medida (cm)', 'Cantidad'], rows: [['240', '2 piezas'], ['210', '2 piezas'], ['180', '5 piezas'], ['150 / 75', '2 / 2 piezas']] } },
+          { role: 'bot', tag: 'Solución lista', text: 'Acomodamos las <strong>13 piezas exactas en solo 4 barras (93.8% de uso)</strong> frente a las 5 barras habituales.' },
+          { role: 'user', tag: 'Ajuste en texto', text: '¿Y si mañana agregan dos piezas de 120 cm?' },
+          { role: 'bot', tag: 'Actualizado', text: 'Te avisamos en segundos si caben en el sobrante de la barra B4 (105 cm) o si conviene abrir una quinta barra.' }
+        ]
+      },
+      mining: {
+        mathNote: 'Enfoque: Asignación de flota minera · Objetivo: mover las 95 TM requeridas respetando la capacidad de cada volquete.',
+        verifier: '✓ 6 frentes cubiertos · 0 sobrecargas',
+        kpis: [
+          { label: 'Flota activa', value: '3 volq.' },
+          { label: 'Carga total', value: '95 TM' },
+          { label: 'Uso prom.', value: '90.5%' }
+        ],
+        chartTitle: 'Uso de capacidad por volquete (TM)',
+        chart: { labels: ['Volquete V1', 'Volquete V2', 'Volquete V3'], values: [32, 35, 28], colors: ['#0F172A', '#0EA5E9', '#6366F1'] },
+        details: [
+          '<strong>Frentes cubiertos:</strong> N1 (18), N2 (14), E1 (20), S1 (15), O1 (16) y Acopio B (12 TM).',
+          'Referencia Perú: USD 0.72/TM en carguío y acarreo (Mina Corihuarmi / UNI).'
+        ],
+        chat: [
+          { role: 'user', tag: 'Inicio', text: 'Queremos asignar 3 volquetes de 35 TM a 6 frentes de carguío minimizando viajes vacíos y colas.' },
+          { role: 'bot', tag: 'Exploración', text: '¿Todos los volquetes pueden entrar a todos los frentes o hay restricciones por tamaño o rampa?' },
+          { role: 'user', tag: 'Reglas', text: 'Los 3 pueden entrar a todos. Total a mover en el turno: 95 TM.' },
+          { role: 'bot', tag: 'Plantilla Excel', text: 'Cargamos estos datos en la plantilla Excel acordada:', excel: { cols: ['Frente', 'Material (TM)'], rows: [['N1 / N2', '18 / 14'], ['E1 / S1', '20 / 15'], ['O1 / Acopio B', '16 / 12']] } },
+          { role: 'bot', tag: 'Solución lista', text: 'Asignamos las <strong>95 TM exactas</strong> con balance equilibrado (V1: 32, V2: 35, V3: 28 TM) y <strong>cero sobrecargas</strong>.' },
+          { role: 'user', tag: 'Ajuste en texto', text: 'Si el frente E1 baja a 15 TM, ¿se libera un viaje?' },
+          { role: 'bot', tag: 'Actualizado', text: 'Sí, el total baja a 90 TM y la carga se reparte en 30 TM por volquete, reduciendo espera en pala.' }
+        ]
+      },
+      gas: {
+        mathNote: 'Enfoque: Reposición de cisternas GNL · Objetivo: evitar quiebres de reserva en cada estación con el menor ciclo posible.',
+        verifier: '✓ Ciclo máx. 6.0 h · 0 quiebres de stock',
+        kpis: [
+          { label: 'Ciclo manual', value: '14.5 h' },
+          { label: 'chat2opt', value: '11.2 h' },
+          { label: 'Ahorro tiempo', value: '-23%' }
+        ],
+        chartTitle: 'Tiempo total combinado de cisternas (h)',
+        chart: { labels: ['Plan manual', 'chat2opt (Óptimo)'], values: [14.5, 11.2], colors: ['#94A3B8', '#0EA5E9'] },
+        details: [
+          '<strong>Cisterna A (6.0 h):</strong> Lurín → Villa → Ate → Huachipa → Retorno',
+          '<strong>Cisterna B (5.2 h):</strong> Lurín → Chilca → Cañete → Retorno'
+        ],
+        chat: [
+          { role: 'user', tag: 'Inicio', text: 'Despachamos gas desde planta Lurín hacia 5 estaciones en Lima y sur chico. ¿Cómo evitamos quiebres de stock?' },
+          { role: 'bot', tag: 'Exploración', text: '¿Cuál es el nivel mínimo de reserva por estación y cuántas cisternas están disponibles hoy?' },
+          { role: 'user', tag: 'Reglas', text: 'Tenemos 2 cisternas operativas y ninguna estación debe bajar de su reserva crítica.' },
+          { role: 'bot', tag: 'Plantilla Excel', text: 'Completa tu archivo Excel con niveles actuales y consumo diario:', excel: { cols: ['Estación', 'Zona', 'Prioridad'], rows: [['Villa / Ate', 'Lima', 'Alta'], ['Huachipa', 'Lima Este', 'Media'], ['Chilca / Cañete', 'Sur', 'Alta']] } },
+          { role: 'bot', tag: 'Solución lista', text: 'Separamos dos rutas limpias: <strong>Cisterna A (6.0 h)</strong> y <strong>Cisterna B (5.2 h)</strong>, bajando el tiempo total de <strong>14.5 h a 11.2 h</strong>.' },
+          { role: 'user', tag: 'Ajuste en texto', text: '¿Qué pasa si Ate duplica consumo esta tarde?' },
+          { role: 'bot', tag: 'Actualizado', text: 'Priorizamos Ate como primera parada de la Cisterna A para proteger su nivel mínimo.' }
         ]
       }
     };
 
-    // STATE
     let activeView = 'inicio';
     let activeCase = 'vrp';
     let activeFilter = 'all';
@@ -1272,6 +1452,10 @@
 
     // CASE STUDIES RENDER
     function renderCaseStudies() {
+      const allBtn = document.querySelector('[data-filter="all"]');
+      if (allBtn) allBtn.textContent = `Todos (${CASE_STUDIES.length})`;
+      const hTitle = document.getElementById('homeCaseCountTitle');
+      if (hTitle) hTitle.textContent = `${CASE_STUDIES.length} casos de estudio`;
       const listEl = document.getElementById('caseStudyList');
       const filtered = activeFilter === 'all' ? CASE_STUDIES : CASE_STUDIES.filter(c => c.category === activeFilter);
       if (!filtered.some(c => c.id === activeStudyId) && filtered.length) {
@@ -1427,8 +1611,8 @@
         data: {
           labels: ['GPT-5.2-pro', 'Claude Opus 4.6', 'Gemini 3 Pro Prev.', 'VRP (prom.)', 'Turnos / Crew'],
           datasets: [
-            { label: '% Factible', data: [65.0, 49.0, 44.5, 41.7, 0.8], backgroundColor: '#0F172A', borderRadius: 6 },
-            { label: '% Óptimo', data: [30.5, 21.5, 8.5, 0.0, 0.0], backgroundColor: '#10B981', borderRadius: 6 }
+            { label: '% factible', data: [65.0, 49.0, 44.5, 41.7, 0.8], backgroundColor: '#0F172A', borderRadius: 6 },
+            { label: '% óptimo', data: [30.5, 21.5, 8.5, 0.0, 0.0], backgroundColor: '#10B981', borderRadius: 6 }
           ]
         },
         options: {
@@ -1441,7 +1625,357 @@
     }
 
     // DEMO (VIEW 4)
-    function renderCase(key) {
+    
+    
+    let vrpMode = 'opt';
+    let prodMode = 'opt';
+    let chatTimerIds = [];
+
+    function clearChatTimers() {
+      chatTimerIds.forEach(id => clearTimeout(id));
+      chatTimerIds = [];
+    }
+
+    function buildChatBubble(msg) {
+      const isUser = msg.role === 'user';
+      let excelHtml = '';
+      if (msg.excel) {
+        excelHtml = `
+          <div class="mt-2 rounded-lg overflow-hidden border border-emerald-200 bg-emerald-50/40 text-[10px]">
+            <div class="px-2 py-1 bg-emerald-600 text-white font-bold flex items-center justify-between">
+              <span>📊 plantilla_datos.xlsx</span>
+              <span class="opacity-90">Ejemplo</span>
+            </div>
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-emerald-50 text-emerald-900">
+                <tr>${msg.excel.cols.map(c => `<th class="px-2 py-1 border-b border-emerald-200 font-bold">${c}</th>`).join('')}</tr>
+              </thead>
+              <tbody class="bg-white text-slate-700">
+                ${msg.excel.rows.map(r => `<tr>${r.map(v => `<td class="px-2 py-1 border-b border-slate-100">${v}</td>`).join('')}</tr>`).join('')}
+              </tbody>
+            </table>
+          </div>`;
+      }
+      return `
+        <div class="flex flex-col ${isUser ? 'items-end' : 'items-start'} transition-all duration-300">
+          <span class="text-[10px] font-bold uppercase tracking-wider mb-1 ${isUser ? 'text-slate-400' : 'text-emerald-700'}">${isUser ? 'Tú' : 'chat2opt'} · ${msg.tag}</span>
+          <div class="max-w-[92%] rounded-2xl px-3.5 py-2.5 text-xs leading-relaxed shadow-sm ${isUser ? 'bg-slate-900 text-white rounded-tr-sm' : 'bg-white border border-emerald-200 text-slate-800 rounded-tl-sm'}">
+            ${msg.text}
+            ${excelHtml}
+          </div>
+        </div>`;
+    }
+
+    function playChatConversation(key, instant = false) {
+      clearChatTimers();
+      const thread = document.getElementById('demoChatThread');
+      const msgs = CASES[key].chat || [];
+      if (!thread) return;
+      thread.innerHTML = '';
+
+      if (instant) {
+        thread.innerHTML = msgs.map(buildChatBubble).join('');
+        thread.scrollTop = thread.scrollHeight;
+        return;
+      }
+
+      msgs.forEach((msg, idx) => {
+        const delay = idx === 0 ? 60 : idx * 650;
+        const tid = setTimeout(() => {
+          const typing = document.getElementById('demoTypingBubble');
+          if (typing) typing.remove();
+          thread.insertAdjacentHTML('beforeend', buildChatBubble(msg));
+          thread.scrollTo({ top: thread.scrollHeight, behavior: 'smooth' });
+
+          if (idx < msgs.length - 1) {
+            thread.insertAdjacentHTML('beforeend', `<div id="demoTypingBubble" class="text-[11px] text-slate-400 italic pl-1">escribiendo…</div>`);
+            thread.scrollTo({ top: thread.scrollHeight, behavior: 'smooth' });
+          }
+        }, delay);
+        chatTimerIds.push(tid);
+      });
+    }
+
+    function renderVrpVisual() {
+      const panel = document.getElementById('demoVisualPanel');
+      const controls = document.getElementById('demoVisualControls');
+      const title = document.getElementById('demoVisualTitle');
+      if (!panel) return;
+      title.textContent = vrpMode === 'opt'
+        ? 'Red de rutas optimizada (sin cruces)'
+        : 'Red de rutas manual (con cruces)';
+      controls.innerHTML = `
+        <button type="button" onclick="window.setVrpMode('manual')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${vrpMode === 'manual' ? 'bg-slate-800 text-white border-slate-800' : 'bg-white text-slate-600 border-slate-200 hover:border-slate-400'}">Manual (54.6 km)</button>
+        <button type="button" onclick="window.setVrpMode('opt')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${vrpMode === 'opt' ? 'bg-emerald-500 text-slate-950 border-emerald-500' : 'bg-white text-slate-600 border-slate-200 hover:border-emerald-400'}">Optimizado (41.8 km)</button>
+      `;
+
+      const nodes = {
+        D:  { x: 250, y: 125, label: 'BASE', sub: 'Salida / Retorno', r: 19 },
+        C1: { x: 125, y: 55,  label: 'C1', sub: '180 kg · 8–10h' },
+        C2: { x: 75,  y: 130, label: 'C2', sub: '220 kg · 9–11h' },
+        C3: { x: 135, y: 205, label: 'C3', sub: '150 kg · 10–12h' },
+        C4: { x: 235, y: 215, label: 'C4', sub: '190 kg · 11–13h' },
+        C5: { x: 365, y: 205, label: 'C5', sub: '210 kg · 10–12h' },
+        C6: { x: 425, y: 130, label: 'C6', sub: '160 kg · 9–11h' },
+        C7: { x: 375, y: 55,  label: 'C7', sub: '240 kg · 8–10h' },
+        C8: { x: 255, y: 38,  label: 'C8', sub: '140 kg · 9–11h' }
+      };
+
+      const routes = vrpMode === 'opt'
+        ? [
+            { name: 'Unidad 1 (740 kg)', color: '#10B981', path: ['D','C1','C2','C3','C4','D'] },
+            { name: 'Unidad 2 (750 kg)', color: '#0EA5E9', path: ['D','C8','C7','C6','C5','D'] }
+          ]
+        : [
+            { name: 'Unidad 1 (cruces)', color: '#EF4444', path: ['D','C1','C5','C2','C7','D'], dash: '5 4' },
+            { name: 'Unidad 2 (cruces)', color: '#F59E0B', path: ['D','C8','C3','C6','C4','D'], dash: '5 4' }
+          ];
+
+      const linesSvg = routes.map(rt => {
+        const pts = rt.path.map(id => `${nodes[id].x},${nodes[id].y}`).join(' ');
+        return `<polyline points="${pts}" fill="none" stroke="${rt.color}" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" ${rt.dash ? `stroke-dasharray="${rt.dash}"` : ''} opacity="0.92" />`;
+      }).join('');
+
+      const nodesSvg = Object.entries(nodes).map(([id, n]) => {
+        const isDepot = id === 'D';
+        const r = n.r || 13;
+        const fill = isDepot ? '#0F172A' : '#FFFFFF';
+        const stroke = isDepot ? '#10B981' : (vrpMode === 'opt' ? '#0F172A' : '#64748B');
+        const txtFill = isDepot ? '#FFFFFF' : '#0F172A';
+        const subY = n.y >= 195 ? n.y + 24 : n.y - 18;
+        return `
+          <g>
+            <circle cx="${n.x}" cy="${n.y}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="2.5"/>
+            <text x="${n.x}" y="${n.y + 3.5}" text-anchor="middle" font-size="9.5" font-weight="800" fill="${txtFill}">${n.label}</text>
+            <text x="${n.x}" y="${subY}" text-anchor="middle" font-size="8.5" font-weight="600" fill="#475569">${n.sub}</text>
+          </g>`;
+      }).join('');
+
+      panel.innerHTML = `
+        <svg viewBox="0 0 500 255" class="w-full h-auto bg-white rounded-xl border border-slate-200">
+          <defs>
+            <pattern id="gridVrp" width="25" height="25" patternUnits="userSpaceOnUse">
+              <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#F1F5F9" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="500" height="255" fill="url(#gridVrp)"/>
+          ${linesSvg}
+          ${nodesSvg}
+        </svg>
+        <div class="flex flex-wrap items-center justify-between gap-2 mt-2 text-[11px] text-slate-600">
+          <div class="flex flex-wrap gap-3">
+            ${routes.map(rt => `<span class="inline-flex items-center gap-1.5 font-semibold"><span class="w-3 h-1.5 rounded-full inline-block" style="background:${rt.color}"></span>${rt.name}</span>`).join('')}
+          </div>
+          <span class="font-bold ${vrpMode === 'opt' ? 'text-emerald-700' : 'text-rose-700'}">
+            ${vrpMode === 'opt' ? 'Total: 41.8 km (−12.8 km · 23.4% menos)' : 'Total: 54.6 km (3 cruces detectados)'}
+          </span>
+        </div>
+      `;
+    }
+
+    window.setVrpMode = function(mode) {
+      vrpMode = mode;
+      renderVrpVisual();
+    };
+
+    function renderProductionGantt() {
+      const panel = document.getElementById('demoVisualPanel');
+      const controls = document.getElementById('demoVisualControls');
+      const title = document.getElementById('demoVisualTitle');
+      if (!panel) return;
+      const horizon = 14;
+      title.textContent = prodMode === 'opt'
+        ? 'Diagrama de Gantt optimizado (cierre en 10 h)'
+        : 'Diagrama de Gantt manual (cierre en 14 h)';
+      controls.innerHTML = `
+        <button type="button" onclick="window.setProdMode('manual')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${prodMode === 'manual' ? 'bg-slate-800 text-white border-slate-800' : 'bg-white text-slate-600 border-slate-200 hover:border-slate-400'}">Manual (14 h)</button>
+        <button type="button" onclick="window.setProdMode('opt')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${prodMode === 'opt' ? 'bg-emerald-500 text-slate-950 border-emerald-500' : 'bg-white text-slate-600 border-slate-200 hover:border-emerald-400'}">Optimizado (10 h)</button>
+      `;
+
+      const lines = prodMode === 'opt'
+        ? [
+            { name: 'Línea A', tasks: [{ id:'OP-101', s:0, d:2, c:'#0F172A' }, { id:'OP-103', s:2, d:3, c:'#0284C7' }, { id:'OP-104', s:5, d:2, c:'#6366F1' }, { id:'OP-105', s:7, d:2, c:'#F59E0B' }] },
+            { name: 'Línea B', tasks: [{ id:'OP-102', s:0, d:2, c:'#10B981' }, { id:'OP-101', s:2, d:3, c:'#0F172A' }, { id:'OP-106', s:5, d:2, c:'#EC4899' }, { id:'OP-104', s:7, d:2, c:'#6366F1' }] },
+            { name: 'Línea C', tasks: [{ id:'OP-102', s:2, d:2, c:'#10B981' }, { id:'OP-101', s:5, d:2, c:'#0F172A' }, { id:'OP-103', s:7, d:2, c:'#0284C7' }, { id:'OP-106', s:9, d:1, c:'#EC4899' }] }
+          ]
+        : [
+            { name: 'Línea A', tasks: [{ id:'OP-101', s:0, d:2, c:'#0F172A' }, { id:'OP-104', s:3, d:2, c:'#6366F1' }, { id:'OP-103', s:6, d:3, c:'#0284C7' }, { id:'OP-105', s:10, d:2, c:'#F59E0B' }] },
+            { name: 'Línea B', tasks: [{ id:'OP-101', s:2, d:3, c:'#0F172A' }, { id:'OP-102', s:6, d:2, c:'#10B981' }, { id:'OP-104', s:8, d:2, c:'#6366F1' }, { id:'OP-106', s:11, d:2, c:'#EC4899' }] },
+            { name: 'Línea C', tasks: [{ id:'OP-101', s:5, d:2, c:'#0F172A' }, { id:'OP-102', s:8, d:2, c:'#10B981' }, { id:'OP-103', s:10, d:2, c:'#0284C7' }, { id:'OP-106', s:13, d:1, c:'#EC4899' }] }
+          ];
+
+      const endMark = prodMode === 'opt' ? 10 : 14;
+      const ticks = [0, 2, 4, 6, 8, 10, 12, 14];
+
+      panel.innerHTML = `
+        <div class="bg-white rounded-xl border border-slate-200 p-3.5 space-y-2.5">
+          <div class="flex items-center pl-16">
+            <div class="flex-1 flex justify-between text-[9px] font-bold text-slate-400">
+              ${ticks.map(t => `<span>${t}h</span>`).join('')}
+            </div>
+          </div>
+          ${lines.map(ln => `
+            <div class="flex items-center gap-2">
+              <div class="w-14 text-[11px] font-extrabold text-slate-700 shrink-0">${ln.name}</div>
+              <div class="relative flex-1 h-8 rounded-lg bg-slate-100 border border-slate-200 overflow-hidden">
+                ${ln.tasks.map(t => `
+                  <div title="${t.id}: ${t.s}h a ${t.s+t.d}h" style="left:${(t.s/horizon)*100}%; width:${(t.d/horizon)*100}%; background:${t.c}" class="absolute top-0.5 bottom-0.5 rounded-md text-[9px] font-bold text-white flex items-center justify-center border border-white/40 truncate px-0.5">${t.id.replace('OP-','')}</div>
+                `).join('')}
+                <div style="left:${(endMark/horizon)*100}%" class="absolute top-0 bottom-0 w-0.5 ${prodMode==='opt'?'bg-emerald-500':'bg-rose-500'}"></div>
+              </div>
+            </div>
+          `).join('')}
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-[11px]">
+            <span class="text-slate-500">Cada bloque indica orden de producción (OP-101 a OP-106).</span>
+            <span class="font-bold ${prodMode==='opt'?'text-emerald-700':'text-rose-700'}">
+              ${prodMode==='opt' ? 'Cierre total: 10 h (−4 h libres por turno)' : 'Cierre total: 14 h (tiempos muertos acumulados)'}
+            </span>
+          </div>
+        </div>`;
+    }
+
+    window.setProdMode = function(mode) {
+      prodMode = mode;
+      renderProductionGantt();
+    };
+
+    function renderMiningVisual() {
+      const panel = document.getElementById('demoVisualPanel');
+      const controls = document.getElementById('demoVisualControls');
+      const title = document.getElementById('demoVisualTitle');
+      title.textContent = 'Asignación de carga por volquete (máx. 35 TM)';
+      controls.innerHTML = `<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">95 TM movidas · 0 sobrecargas</span>`;
+      const trucks = [
+        { name: 'Volquete V1', total: 32, cap: 35, segs: [{ label: 'N1 · 18 TM', val: 18, color: '#0F172A' }, { label: 'N2 · 14 TM', val: 14, color: '#10B981' }] },
+        { name: 'Volquete V2', total: 35, cap: 35, segs: [{ label: 'E1 · 20 TM', val: 20, color: '#0284C7' }, { label: 'S1 · 15 TM', val: 15, color: '#0EA5E9' }] },
+        { name: 'Volquete V3', total: 28, cap: 35, segs: [{ label: 'O1 · 16 TM', val: 16, color: '#6366F1' }, { label: 'Acopio B · 12', val: 12, color: '#8B5CF6' }] }
+      ];
+      panel.innerHTML = `<div class="space-y-3 bg-white rounded-xl border border-slate-200 p-3.5">` +
+        trucks.map(t => {
+          const pct = Math.round((t.total / t.cap) * 100);
+          return `
+            <div>
+              <div class="flex justify-between text-[11px] font-bold text-slate-700 mb-1">
+                <span>${t.name}</span>
+                <span class="tabular-nums">${t.total} / ${t.cap} TM (${pct}%)</span>
+              </div>
+              <div class="flex h-7 w-full rounded-lg overflow-hidden bg-slate-100 border border-slate-200">
+                ${t.segs.map(s => `<div style="width:${(s.val/t.cap)*100}%; background:${s.color}" class="h-full text-[10px] font-bold text-white flex items-center justify-center truncate px-1">${s.label}</div>`).join('')}
+                ${t.total < t.cap ? `<div style="width:${((t.cap-t.total)/t.cap)*100}%" class="h-full text-[9px] font-semibold text-slate-400 flex items-center justify-center">libre ${t.cap-t.total}</div>` : ''}
+              </div>
+            </div>`;
+        }).join('') +
+      `<div class="text-[11px] text-slate-500 pt-1">6 frentes cubiertos exactamente: N1 (18), N2 (14), E1 (20), S1 (15), O1 (16) y Acopio B (12) = <strong>95 TM</strong>.</div></div>`;
+    }
+
+    function renderGasVisual() {
+      const panel = document.getElementById('demoVisualPanel');
+      const controls = document.getElementById('demoVisualControls');
+      const title = document.getElementById('demoVisualTitle');
+      title.textContent = 'Secuencia de despacho desde planta Lurín';
+      controls.innerHTML = `<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">Ciclo máx. 6.0 h · 0 quiebres</span>`;
+      const routes = [
+        { name: 'Cisterna A', total: '6.0 h', color: '#10B981', stops: ['Lurín (Salida)', 'Villa', 'Ate', 'Huachipa', 'Retorno'] },
+        { name: 'Cisterna B', total: '5.2 h', color: '#0EA5E9', stops: ['Lurín (Salida)', 'Chilca', 'Cañete', 'Retorno'] }
+      ];
+      panel.innerHTML = `<div class="space-y-3.5 bg-white rounded-xl border border-slate-200 p-3.5">` +
+        routes.map(r => `
+          <div>
+            <div class="flex justify-between text-[11px] font-bold text-slate-700 mb-2">
+              <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full" style="background:${r.color}"></span>${r.name}</span>
+              <span class="tabular-nums text-slate-500">Duración total: <strong class="text-slate-900">${r.total}</strong></span>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              ${r.stops.map((st, idx) => `
+                <span class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold ${idx === 0 ? 'bg-slate-900 text-white' : idx === r.stops.length - 1 ? 'bg-slate-100 text-slate-600 border border-slate-200' : 'bg-emerald-50 text-slate-800 border border-emerald-200'}">${st}</span>
+                ${idx < r.stops.length - 1 ? '<span class="text-slate-400 font-bold text-xs">→</span>' : ''}
+              `).join('')}
+            </div>
+          </div>`).join('') +
+      `<div class="text-[11px] text-slate-500 pt-1">Cada estación recibe reposición antes de llegar a su nivel crítico mínimo de reserva.</div></div>`;
+    }
+
+    function renderCutsVisual() {
+      const panel = document.getElementById('demoVisualPanel');
+      const controls = document.getElementById('demoVisualControls');
+      const title = document.getElementById('demoVisualTitle');
+      title.textContent = 'Patrón de corte óptimo en barras estándar de 600 cm';
+      controls.innerHTML = `<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">4 barras · 93.8% uso</span>`;
+      const bars = [
+        { name: 'B1', used: 600, pieces: [240, 210, 150] },
+        { name: 'B2', used: 585, pieces: [180, 180, 150, 75] },
+        { name: 'B3', used: 570, pieces: [210, 180, 180] },
+        { name: 'B4', used: 495, pieces: [240, 180, 75] }
+      ];
+      const colors = { 240: '#0F172A', 210: '#0284C7', 180: '#10B981', 150: '#6366F1', 75: '#F59E0B' };
+      panel.innerHTML = `<div class="space-y-2.5 bg-white rounded-xl border border-slate-200 p-3.5">` +
+        bars.map(b => {
+          const waste = 600 - b.used;
+          return `
+            <div class="flex items-center gap-2">
+              <div class="w-8 text-[11px] font-extrabold text-slate-700 shrink-0">${b.name}</div>
+              <div class="flex-1 flex h-7 rounded-md overflow-hidden border border-slate-300 bg-slate-100">
+                ${b.pieces.map(p => `<div style="width:${(p/600)*100}%; background:${colors[p]}" class="h-full border-r border-white/40 text-[10px] font-bold text-white flex items-center justify-center">${p}</div>`).join('')}
+                ${waste > 0 ? `<div style="width:${(waste/600)*100}%" class="h-full text-[9px] font-bold text-rose-700 bg-rose-50 flex items-center justify-center">${waste}</div>` : ''}
+              </div>
+              <div class="w-16 text-right text-[10px] font-bold text-slate-600 tabular-nums shrink-0">${b.used}/600 cm</div>
+            </div>`;
+        }).join('') +
+      `<div class="text-[11px] text-slate-500 pt-1"><strong>13 piezas exactas</strong> (2,250 cm útiles de 2,400 cm = <strong>93.8%</strong>). A mano suele requerir <strong>5 barras</strong> (75.0% de uso).</div></div>`;
+    }
+
+    function renderShiftsVisual() {
+      const panel = document.getElementById('demoVisualPanel');
+      const controls = document.getElementById('demoVisualControls');
+      const title = document.getElementById('demoVisualTitle');
+      title.textContent = 'Malla semanal de turnos (máx. 48 h legales)';
+      controls.innerHTML = `<span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">176 h totales · 0 excesos</span>`;
+      const days = ['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
+      const staff = [
+        { name: 'Ana',    hrs: 40, d: [1,1,1,1,1,0,0] },
+        { name: 'Carlos', hrs: 40, d: [0,1,1,1,1,1,0] },
+        { name: 'Diego',  hrs: 32, d: [1,0,1,0,1,1,0] },
+        { name: 'Lucía',  hrs: 32, d: [1,0,0,1,0,1,1] },
+        { name: 'Mateo',  hrs: 32, d: [0,1,0,0,1,1,1] }
+      ];
+      const cov = [3,3,3,3,4,4,2];
+      panel.innerHTML = `
+        <div class="bg-white rounded-xl border border-slate-200 overflow-x-auto">
+          <table class="w-full text-[11px] border-collapse">
+            <thead class="bg-slate-900 text-white">
+              <tr>
+                <th class="text-left px-2.5 py-2 font-bold">Persona</th>
+                ${days.map(d => `<th class="px-1.5 py-2 text-center font-semibold">${d}</th>`).join('')}
+                <th class="px-2 py-2 text-right font-bold">Horas</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              ${staff.map(p => `
+                <tr>
+                  <td class="px-2.5 py-1.5 font-bold text-slate-800 whitespace-nowrap">${p.name}</td>
+                  ${p.d.map(on => `<td class="px-1 py-1.5 text-center">${on ? '<span class="inline-block w-6 py-0.5 rounded bg-emerald-500 text-slate-950 font-bold text-[10px]">8h</span>' : '<span class="inline-block w-6 py-0.5 rounded bg-slate-100 text-slate-400 text-[10px]">–</span>'}</td>`).join('')}
+                  <td class="px-2 py-1.5 text-right font-bold text-emerald-700 tabular-nums">${p.hrs}h</td>
+                </tr>`).join('')}
+              <tr class="bg-slate-50 font-extrabold text-slate-800 border-t border-slate-200">
+                <td class="px-2.5 py-1.5">Cobertura</td>
+                ${cov.map(c => `<td class="px-1 py-1.5 text-center tabular-nums">${c}</td>`).join('')}
+                <td class="px-2 py-1.5 text-right tabular-nums">176h</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>`;
+    }
+
+    function renderDemoVisual(key) {
+      if (key === 'vrp') renderVrpVisual();
+      else if (key === 'production') renderProductionGantt();
+      else if (key === 'shifts') renderShiftsVisual();
+      else if (key === 'cuts') renderCutsVisual();
+      else if (key === 'mining') renderMiningVisual();
+      else if (key === 'gas') renderGasVisual();
+    }
+
+    function renderCase(key, instantChat = false) {
       activeCase = key;
       const c = CASES[key];
       document.querySelectorAll('.case-btn').forEach(b => {
@@ -1450,11 +1984,11 @@
           ? 'case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-900 text-white shadow-sm'
           : 'case-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-slate-700 hover:border-emerald-500';
       });
-      document.getElementById('demoUserMsg').textContent = `"${c.user}"`;
-      document.getElementById('demoBotMsg').innerHTML = c.bot;
       document.getElementById('demoMathNote').textContent = c.mathNote;
       document.getElementById('demoVerifier').textContent = c.verifier;
       document.getElementById('demoChartTitle').textContent = c.chartTitle;
+      renderDemoVisual(key);
+      playChatConversation(key, instantChat);
       document.getElementById('demoKpis').innerHTML = c.kpis.map(k => `
         <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5 text-center">
           <div class="text-[10px] text-slate-500">${k.label}</div>
@@ -1539,6 +2073,9 @@
       });
 
       document.querySelectorAll('.case-btn').forEach(btn => btn.addEventListener('click', () => renderCase(btn.dataset.case)));
+      document.getElementById('demoShowAllBtn')?.addEventListener('click', () => {
+        playChatConversation(activeCase, true);
+      });
       document.getElementById('demoRunBtn').addEventListener('click', () => {
         renderCase(activeCase);
         showToast('Ejemplo recalculado y auditado');
