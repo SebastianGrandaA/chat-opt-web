@@ -946,24 +946,29 @@
         </div>
         <button type="button" id="closePilotModal" class="p-1.5 rounded-lg hover:bg-white/10 text-slate-300" aria-label="Cerrar"><i data-lucide="x" class="w-5 h-5"></i></button>
       </div>
-      <form id="pilotForm" class="p-6 space-y-3.5 text-sm">
+      <form id="pilotForm" action="https://api.web3forms.com/submit" method="POST" class="p-6 space-y-3.5 text-sm">
+        <input type="hidden" name="access_key" id="web3formsKey" value="c6064bd1-64a0-4cb8-be52-e79a7ef0080f" />
+        <input type="hidden" name="subject" value="Nueva solicitud de piloto — chat2opt" />
+        <input type="hidden" name="from_name" value="chat-opt.com" />
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off" />
         <div>
           <label class="block text-xs font-semibold text-slate-700 mb-1">Nombre</label>
-          <input required type="text" placeholder="Tu nombre" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          <input required name="nombre" type="text" placeholder="Tu nombre" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-700 mb-1">Empresa</label>
-          <input required type="text" placeholder="Nombre de tu empresa" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          <input required name="empresa" type="text" placeholder="Nombre de tu empresa" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-700 mb-1">WhatsApp o correo</label>
-          <input required type="text" placeholder="+51 999 999 999 o correo@empresa.pe" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          <input required name="contacto" type="text" placeholder="+51 999 999 999 o correo@empresa.pe" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-700 mb-1">Interés principal</label>
-          <input id="pilotInterest" type="text" value="Diagnóstico Gratis (S/ 0)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-700" />
+          <input id="pilotInterest" name="interes" type="text" value="Diagnóstico Gratis (S/ 0)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold text-slate-700" />
         </div>
-        <button type="submit" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm transition">Enviar solicitud</button>
+        <button id="pilotSubmitBtn" type="submit" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 disabled:opacity-60 text-slate-950 font-bold text-sm transition">Enviar solicitud</button>
+        <p id="pilotStatus" class="hidden text-xs font-medium text-center pt-1"></p>
       </form>
     </div>
   </div>
@@ -2093,11 +2098,51 @@
         });
       });
       document.getElementById('closePilotModal').addEventListener('click', () => document.getElementById('pilotModal').classList.add('hidden'));
-      document.getElementById('pilotForm').addEventListener('submit', (e) => {
+      document.getElementById('pilotForm').addEventListener('submit', async (e) => {
         e.preventDefault();
-        e.target.reset();
-        document.getElementById('pilotModal').classList.add('hidden');
-        showToast('¡Recibido! Te contactaremos para coordinar tu piloto gratis.');
+        const form = e.target;
+        const btn = document.getElementById('pilotSubmitBtn');
+        const statusEl = document.getElementById('pilotStatus');
+        const keyVal = (document.getElementById('web3formsKey')?.value || '').trim();
+
+        statusEl.className = 'text-xs font-medium text-center pt-1 text-slate-600';
+        statusEl.textContent = '';
+
+        if (!keyVal || keyVal === '') {
+          statusEl.className = 'text-xs font-medium text-center pt-1 text-amber-700';
+          statusEl.textContent = 'Falta configurar tu access_key de Web3Forms en el HTML.';
+          statusEl.classList.remove('hidden');
+          showToast('Configura tu access_key de Web3Forms para activar el envío.');
+          return;
+        }
+
+        const payload = Object.fromEntries(new FormData(form).entries());
+        btn.disabled = true;
+        btn.textContent = 'Enviando...';
+
+        try {
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          const data = await res.json();
+          if (res.ok && data.success) {
+            form.reset();
+            statusEl.classList.add('hidden');
+            document.getElementById('pilotModal').classList.add('hidden');
+            showToast('¡Recibido! Te contactaremos para coordinar tu piloto gratis.');
+          } else {
+            throw new Error(data.message || 'No se pudo enviar la solicitud.');
+          }
+        } catch (err) {
+          statusEl.className = 'text-xs font-medium text-center pt-1 text-rose-600';
+          statusEl.textContent = 'Error al enviar. Escríbenos a sebastian.grandaa@icloud.com';
+          statusEl.classList.remove('hidden');
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Enviar solicitud';
+        }
       });
     });
   </script>
